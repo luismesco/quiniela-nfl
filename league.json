@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T19:36:03.026Z",
+  "fetchedAt": "2026-11-29T19:36:48.243Z",
   "calendarUpdatedAt": "2026-11-29T19:36:03.026Z",
   "standingsUpdatedAt": "2026-11-29T19:36:03.026Z",
   "standingsSource": "ESPN",
@@ -2600,7 +2600,7 @@
       "venue": "Hard Rock Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 16,
+      "awayScore": 17,
       "homeScore": 3
     },
     {
