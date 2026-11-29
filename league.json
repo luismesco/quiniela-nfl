@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T21:25:50.169Z",
-  "calendarUpdatedAt": "2026-11-29T21:23:36.496Z",
-  "standingsUpdatedAt": "2026-11-29T21:23:36.496Z",
+  "fetchedAt": "2026-11-29T21:26:13.400Z",
+  "calendarUpdatedAt": "2026-11-29T21:26:13.400Z",
+  "standingsUpdatedAt": "2026-11-29T21:26:13.400Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2659,9 +2659,9 @@
       "timeTbd": false,
       "venue": "Levi's Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_12_LV_CLE",
@@ -4919,25 +4919,25 @@
         },
         {
           "team": "NYJ",
-          "sourceOrder": 11,
-          "wins": 3,
+          "sourceOrder": 10,
+          "wins": 4,
           "losses": 8,
           "ties": 0,
-          "pct": 0.27272728,
-          "differential": -57,
-          "pointsFor": 221,
-          "pointsAgainst": 278
+          "pct": 0.33333334,
+          "differential": -46,
+          "pointsFor": 244,
+          "pointsAgainst": 290
         },
         {
           "team": "MIA",
-          "sourceOrder": 13,
+          "sourceOrder": 14,
           "wins": 1,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pct": 0.1,
-          "differential": -93,
-          "pointsFor": 157,
-          "pointsAgainst": 250
+          "pct": 0.09090909,
+          "differential": -104,
+          "pointsFor": 169,
+          "pointsAgainst": 273
         }
       ]
     },
@@ -4980,7 +4980,7 @@
         },
         {
           "team": "BAL",
-          "sourceOrder": 10,
+          "sourceOrder": 11,
           "wins": 4,
           "losses": 8,
           "ties": 0,
@@ -5080,7 +5080,7 @@
         },
         {
           "team": "LAC",
-          "sourceOrder": 14,
+          "sourceOrder": 13,
           "wins": 1,
           "losses": 9,
           "ties": 0,
