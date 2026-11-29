@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T20:22:33.749Z",
+  "fetchedAt": "2026-11-29T20:26:19.185Z",
   "calendarUpdatedAt": "2026-11-29T20:22:33.749Z",
   "standingsUpdatedAt": "2026-11-29T20:22:33.749Z",
   "standingsSource": "ESPN",
@@ -2571,7 +2571,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 20,
-      "homeScore": 23
+      "homeScore": 30
     },
     {
       "id": "2026_12_TEN_JAX",
@@ -2616,7 +2616,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 14,
-      "homeScore": 14
+      "homeScore": 20
     },
     {
       "id": "2026_12_NE_LAC",
