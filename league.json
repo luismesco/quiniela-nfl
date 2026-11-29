@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T20:35:49.328Z",
-  "calendarUpdatedAt": "2026-11-29T20:32:05.659Z",
-  "standingsUpdatedAt": "2026-11-29T20:32:05.659Z",
+  "fetchedAt": "2026-11-29T20:36:04.981Z",
+  "calendarUpdatedAt": "2026-11-29T20:36:04.981Z",
+  "standingsUpdatedAt": "2026-11-29T20:36:04.981Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2570,7 +2570,7 @@
       "venue": "Lucas Oil Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 26,
+      "awayScore": 27,
       "homeScore": 30
     },
     {
@@ -2616,7 +2616,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 14,
-      "homeScore": 27
+      "homeScore": 28
     },
     {
       "id": "2026_12_NE_LAC",
