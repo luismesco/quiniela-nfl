@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T19:42:34.406Z",
+  "fetchedAt": "2026-11-29T19:45:18.414Z",
   "calendarUpdatedAt": "2026-11-29T19:42:34.406Z",
   "standingsUpdatedAt": "2026-11-29T19:42:34.406Z",
   "standingsSource": "ESPN",
@@ -2540,7 +2540,7 @@
       "venue": "Paycor Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 0,
+      "awayScore": 3,
       "homeScore": 9
     },
     {
