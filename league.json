@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T21:12:49.930Z",
-  "calendarUpdatedAt": "2026-11-29T21:07:42.002Z",
-  "standingsUpdatedAt": "2026-11-29T21:07:42.002Z",
+  "fetchedAt": "2026-11-29T21:13:03.883Z",
+  "calendarUpdatedAt": "2026-11-29T21:13:03.883Z",
+  "standingsUpdatedAt": "2026-11-29T21:13:03.883Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5021,12 +5021,12 @@
           "team": "IND",
           "sourceOrder": 12,
           "wins": 3,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pct": 0.27272728,
-          "differential": -86,
-          "pointsFor": 211,
-          "pointsAgainst": 297
+          "pct": 0.25,
+          "differential": -90,
+          "pointsFor": 241,
+          "pointsAgainst": 331
         },
         {
           "team": "TEN",
@@ -5097,14 +5097,14 @@
       "teams": [
         {
           "team": "NYG",
-          "sourceOrder": 5,
-          "wins": 6,
+          "sourceOrder": 4,
+          "wins": 7,
           "losses": 3,
           "ties": 1,
-          "pct": 0.65,
-          "differential": 12,
-          "pointsFor": 226,
-          "pointsAgainst": 214
+          "pct": 0.6818182,
+          "differential": 16,
+          "pointsFor": 260,
+          "pointsAgainst": 244
         },
         {
           "team": "WAS",
@@ -5258,7 +5258,7 @@
         },
         {
           "team": "LA",
-          "sourceOrder": 4,
+          "sourceOrder": 5,
           "wins": 7,
           "losses": 4,
           "ties": 0,
