@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T21:04:49.794Z",
-  "calendarUpdatedAt": "2026-11-29T21:00:36.512Z",
-  "standingsUpdatedAt": "2026-11-29T21:00:36.512Z",
+  "fetchedAt": "2026-11-29T21:05:05.516Z",
+  "calendarUpdatedAt": "2026-11-29T21:05:05.516Z",
+  "standingsUpdatedAt": "2026-11-29T21:05:05.516Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5170,13 +5170,13 @@
         {
           "team": "MIN",
           "sourceOrder": 3,
-          "wins": 7,
+          "wins": 8,
           "losses": 3,
           "ties": 0,
-          "pct": 0.7,
-          "differential": 25,
-          "pointsFor": 186,
-          "pointsAgainst": 161
+          "pct": 0.72727275,
+          "differential": 39,
+          "pointsFor": 214,
+          "pointsAgainst": 175
         },
         {
           "team": "GB",
@@ -5218,19 +5218,8 @@
           "pointsAgainst": 209
         },
         {
-          "team": "ATL",
-          "sourceOrder": 13,
-          "wins": 3,
-          "losses": 7,
-          "ties": 0,
-          "pct": 0.3,
-          "differential": -57,
-          "pointsFor": 201,
-          "pointsAgainst": 258
-        },
-        {
           "team": "NO",
-          "sourceOrder": 14,
+          "sourceOrder": 13,
           "wins": 3,
           "losses": 7,
           "ties": 0,
@@ -5238,6 +5227,17 @@
           "differential": -42,
           "pointsFor": 215,
           "pointsAgainst": 257
+        },
+        {
+          "team": "ATL",
+          "sourceOrder": 14,
+          "wins": 3,
+          "losses": 8,
+          "ties": 0,
+          "pct": 0.27272728,
+          "differential": -71,
+          "pointsFor": 215,
+          "pointsAgainst": 286
         }
       ]
     },
