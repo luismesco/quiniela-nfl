@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T20:48:39.258Z",
+  "fetchedAt": "2026-11-29T20:52:19.677Z",
   "calendarUpdatedAt": "2026-11-29T20:48:39.258Z",
   "standingsUpdatedAt": "2026-11-29T20:48:39.258Z",
   "standingsSource": "ESPN",
@@ -2586,7 +2586,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 20,
-      "homeScore": 34
+      "homeScore": 37
     },
     {
       "id": "2026_12_NYJ_MIA",
