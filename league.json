@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T21:07:19.861Z",
-  "calendarUpdatedAt": "2026-11-29T21:07:07.716Z",
-  "standingsUpdatedAt": "2026-11-29T21:07:07.716Z",
+  "fetchedAt": "2026-11-29T21:07:42.002Z",
+  "calendarUpdatedAt": "2026-11-29T21:07:42.002Z",
+  "standingsUpdatedAt": "2026-11-29T21:07:42.002Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4930,7 +4930,7 @@
         },
         {
           "team": "MIA",
-          "sourceOrder": 14,
+          "sourceOrder": 13,
           "wins": 1,
           "losses": 9,
           "ties": 0,
@@ -4947,7 +4947,7 @@
       "teams": [
         {
           "team": "CIN",
-          "sourceOrder": 1,
+          "sourceOrder": 2,
           "wins": 8,
           "losses": 3,
           "ties": 0,
@@ -4997,14 +4997,14 @@
       "teams": [
         {
           "team": "JAX",
-          "sourceOrder": 4,
-          "wins": 7,
+          "sourceOrder": 1,
+          "wins": 8,
           "losses": 3,
           "ties": 0,
-          "pct": 0.7,
-          "differential": 120,
-          "pointsFor": 287,
-          "pointsAgainst": 167
+          "pct": 0.72727275,
+          "differential": 137,
+          "pointsFor": 324,
+          "pointsAgainst": 187
         },
         {
           "team": "HOU",
@@ -5032,12 +5032,12 @@
           "team": "TEN",
           "sourceOrder": 15,
           "wins": 1,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pct": 0.1,
-          "differential": -93,
-          "pointsFor": 197,
-          "pointsAgainst": 290
+          "pct": 0.09090909,
+          "differential": -110,
+          "pointsFor": 217,
+          "pointsAgainst": 327
         }
       ]
     },
@@ -5047,7 +5047,7 @@
       "teams": [
         {
           "team": "DEN",
-          "sourceOrder": 2,
+          "sourceOrder": 3,
           "wins": 8,
           "losses": 3,
           "ties": 0,
@@ -5058,7 +5058,7 @@
         },
         {
           "team": "KC",
-          "sourceOrder": 3,
+          "sourceOrder": 4,
           "wins": 8,
           "losses": 3,
           "ties": 0,
@@ -5080,7 +5080,7 @@
         },
         {
           "team": "LAC",
-          "sourceOrder": 13,
+          "sourceOrder": 14,
           "wins": 1,
           "losses": 9,
           "ties": 0,
