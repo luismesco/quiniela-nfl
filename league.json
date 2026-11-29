@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T22:48:07.962Z",
+  "fetchedAt": "2026-11-29T22:50:51.592Z",
   "calendarUpdatedAt": "2026-11-29T22:48:07.962Z",
   "standingsUpdatedAt": "2026-11-29T22:48:07.962Z",
   "standingsSource": "ESPN",
@@ -2660,7 +2660,7 @@
       "venue": "Levi's Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 14,
+      "awayScore": 17,
       "homeScore": 3
     },
     {
