@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T22:11:13.986Z",
+  "fetchedAt": "2026-11-29T22:13:50.934Z",
   "calendarUpdatedAt": "2026-11-29T22:11:13.986Z",
   "standingsUpdatedAt": "2026-11-29T22:11:13.986Z",
   "standingsSource": "ESPN",
@@ -2646,7 +2646,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 7,
-      "homeScore": 0
+      "homeScore": 6
     },
     {
       "id": "2026_12_SEA_SF",
