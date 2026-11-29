@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-29T21:23:36.496Z",
+  "fetchedAt": "2026-11-29T21:25:50.169Z",
   "calendarUpdatedAt": "2026-11-29T21:23:36.496Z",
   "standingsUpdatedAt": "2026-11-29T21:23:36.496Z",
   "standingsSource": "ESPN",
@@ -2644,9 +2644,9 @@
       "timeTbd": false,
       "venue": "State Farm Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_12_SEA_SF",
