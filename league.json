@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-30T00:36:40.674Z",
+  "fetchedAt": "2026-11-30T01:34:09.673Z",
   "calendarUpdatedAt": "2026-11-30T00:36:40.674Z",
   "standingsUpdatedAt": "2026-11-30T00:36:40.674Z",
   "standingsSource": "ESPN",
@@ -2674,9 +2674,9 @@
       "timeTbd": false,
       "venue": "Huntington Bank Field",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_12_CAR_TB",
