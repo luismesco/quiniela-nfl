@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-30T00:27:23.407Z",
-  "calendarUpdatedAt": "2026-11-30T00:22:09.643Z",
-  "standingsUpdatedAt": "2026-11-30T00:22:09.643Z",
+  "fetchedAt": "2026-11-30T00:27:39.168Z",
+  "calendarUpdatedAt": "2026-11-30T00:27:39.168Z",
+  "standingsUpdatedAt": "2026-11-30T00:27:39.168Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5109,13 +5109,13 @@
         {
           "team": "WAS",
           "sourceOrder": 9,
-          "wins": 4,
+          "wins": 5,
           "losses": 5,
           "ties": 1,
-          "pct": 0.45,
-          "differential": -25,
-          "pointsFor": 218,
-          "pointsAgainst": 243
+          "pct": 0.5,
+          "differential": -15,
+          "pointsFor": 245,
+          "pointsAgainst": 260
         },
         {
           "team": "DAL",
@@ -5230,7 +5230,7 @@
         },
         {
           "team": "NO",
-          "sourceOrder": 15,
+          "sourceOrder": 14,
           "wins": 3,
           "losses": 8,
           "ties": 0,
@@ -5280,14 +5280,14 @@
         },
         {
           "team": "ARI",
-          "sourceOrder": 14,
+          "sourceOrder": 15,
           "wins": 3,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pct": 0.27272728,
-          "differential": -132,
-          "pointsFor": 191,
-          "pointsAgainst": 323
+          "pct": 0.25,
+          "differential": -142,
+          "pointsFor": 208,
+          "pointsAgainst": 350
         }
       ]
     }
