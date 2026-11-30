@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-30T00:06:13.094Z",
+  "fetchedAt": "2026-11-30T00:08:23.003Z",
   "calendarUpdatedAt": "2026-11-30T00:06:13.094Z",
   "standingsUpdatedAt": "2026-11-30T00:06:13.094Z",
   "standingsSource": "ESPN",
@@ -2645,7 +2645,7 @@
       "venue": "State Farm Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 24,
+      "awayScore": 27,
       "homeScore": 10
     },
     {
