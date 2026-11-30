@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-11-30T01:34:09.673Z",
-  "calendarUpdatedAt": "2026-11-30T00:36:40.674Z",
-  "standingsUpdatedAt": "2026-11-30T00:36:40.674Z",
+  "fetchedAt": "2026-11-30T01:34:25.128Z",
+  "calendarUpdatedAt": "2026-11-30T01:34:25.128Z",
+  "standingsUpdatedAt": "2026-11-30T01:34:25.128Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5180,7 +5180,7 @@
         },
         {
           "team": "GB",
-          "sourceOrder": 7,
+          "sourceOrder": 6,
           "wins": 6,
           "losses": 5,
           "ties": 0,
@@ -5248,13 +5248,13 @@
         {
           "team": "SF",
           "sourceOrder": 0,
-          "wins": 9,
+          "wins": 10,
           "losses": 1,
           "ties": 0,
-          "pct": 0.9,
-          "differential": 110,
-          "pointsFor": 316,
-          "pointsAgainst": 206
+          "pct": 0.90909094,
+          "differential": 113,
+          "pointsFor": 336,
+          "pointsAgainst": 223
         },
         {
           "team": "LA",
@@ -5269,14 +5269,14 @@
         },
         {
           "team": "SEA",
-          "sourceOrder": 6,
+          "sourceOrder": 7,
           "wins": 6,
-          "losses": 4,
+          "losses": 5,
           "ties": 0,
-          "pct": 0.6,
-          "differential": 48,
-          "pointsFor": 223,
-          "pointsAgainst": 175
+          "pct": 0.54545456,
+          "differential": 45,
+          "pointsFor": 240,
+          "pointsAgainst": 195
         },
         {
           "team": "ARI",
