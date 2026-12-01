@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-01T03:40:40.276Z",
+  "fetchedAt": "2026-12-01T03:44:48.375Z",
   "calendarUpdatedAt": "2026-12-01T03:40:40.276Z",
   "standingsUpdatedAt": "2026-12-01T03:40:40.276Z",
   "standingsSource": "ESPN",
@@ -2690,7 +2690,7 @@
       "venue": "Raymond James Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 31,
+      "awayScore": 37,
       "homeScore": 20
     },
     {
