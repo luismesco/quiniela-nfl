@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-01T03:00:06.562Z",
+  "fetchedAt": "2026-12-01T03:00:47.648Z",
   "calendarUpdatedAt": "2026-12-01T03:00:06.562Z",
   "standingsUpdatedAt": "2026-12-01T03:00:06.562Z",
   "standingsSource": "ESPN",
@@ -2691,7 +2691,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 17,
-      "homeScore": 13
+      "homeScore": 14
     },
     {
       "id": "2026_13_KC_LA",
