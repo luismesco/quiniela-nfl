@@ -20,6 +20,9 @@ def at(value):
 
 def fetch(url,params=None):
     response=requests.get(url,params=params,headers={'User-Agent':'LaQuinielaFiscalizada/2.0'},verify=certifi.where(),timeout=20)
+    if response.status_code==403 and url.startswith('https://site.api.espn.com/'):
+        alternate=url.replace('https://site.api.espn.com/','https://site.web.api.espn.com/',1)
+        response=requests.get(alternate,params=params,headers={'User-Agent':'LaQuinielaFiscalizada/2.0'},verify=certifi.where(),timeout=20)
     response.raise_for_status()
     return response.json()
 
