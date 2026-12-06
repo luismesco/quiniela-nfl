@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T21:24:20.764Z",
+  "fetchedAt": "2026-12-06T21:26:05.856Z",
   "calendarUpdatedAt": "2026-12-06T21:24:20.764Z",
   "standingsUpdatedAt": "2026-12-06T21:24:20.764Z",
   "standingsSource": "ESPN",
@@ -2869,9 +2869,9 @@
       "timeTbd": false,
       "venue": "Gillette Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_13_HOU_PIT",
