@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T21:12:05.771Z",
-  "calendarUpdatedAt": "2026-12-06T21:08:22.402Z",
-  "standingsUpdatedAt": "2026-12-06T21:08:22.402Z",
+  "fetchedAt": "2026-12-06T21:12:22.417Z",
+  "calendarUpdatedAt": "2026-12-06T21:12:22.417Z",
+  "standingsUpdatedAt": "2026-12-06T21:12:22.417Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5099,12 +5099,12 @@
           "team": "NYG",
           "sourceOrder": 4,
           "wins": 7,
-          "losses": 3,
+          "losses": 4,
           "ties": 1,
-          "pct": 0.6818182,
-          "differential": 16,
-          "pointsFor": 260,
-          "pointsAgainst": 244
+          "pct": 0.625,
+          "differential": 6,
+          "pointsFor": 283,
+          "pointsAgainst": 277
         },
         {
           "team": "WAS",
@@ -5248,13 +5248,13 @@
         {
           "team": "SF",
           "sourceOrder": 0,
-          "wins": 10,
+          "wins": 11,
           "losses": 1,
           "ties": 0,
-          "pct": 0.90909094,
-          "differential": 113,
-          "pointsFor": 336,
-          "pointsAgainst": 223
+          "pct": 0.9166667,
+          "differential": 123,
+          "pointsFor": 369,
+          "pointsAgainst": 246
         },
         {
           "team": "LA",
