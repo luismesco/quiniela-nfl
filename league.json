@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T21:20:35.826Z",
-  "calendarUpdatedAt": "2026-12-06T21:15:21.868Z",
-  "standingsUpdatedAt": "2026-12-06T21:15:21.868Z",
+  "fetchedAt": "2026-12-06T21:20:51.740Z",
+  "calendarUpdatedAt": "2026-12-06T21:20:51.740Z",
+  "standingsUpdatedAt": "2026-12-06T21:20:51.740Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5180,14 +5180,14 @@
         },
         {
           "team": "GB",
-          "sourceOrder": 7,
-          "wins": 6,
+          "sourceOrder": 6,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pct": 0.54545456,
-          "differential": -8,
-          "pointsFor": 239,
-          "pointsAgainst": 247
+          "pct": 0.5833333,
+          "differential": 5,
+          "pointsFor": 272,
+          "pointsAgainst": 267
         }
       ]
     },
@@ -5197,7 +5197,7 @@
       "teams": [
         {
           "team": "CAR",
-          "sourceOrder": 6,
+          "sourceOrder": 7,
           "wins": 6,
           "losses": 5,
           "ties": 0,
@@ -5218,19 +5218,8 @@
           "pointsAgainst": 259
         },
         {
-          "team": "NO",
-          "sourceOrder": 13,
-          "wins": 3,
-          "losses": 8,
-          "ties": 0,
-          "pct": 0.27272728,
-          "differential": -52,
-          "pointsFor": 224,
-          "pointsAgainst": 276
-        },
-        {
           "team": "ATL",
-          "sourceOrder": 14,
+          "sourceOrder": 13,
           "wins": 3,
           "losses": 9,
           "ties": 0,
@@ -5238,6 +5227,17 @@
           "differential": -79,
           "pointsFor": 227,
           "pointsAgainst": 306
+        },
+        {
+          "team": "NO",
+          "sourceOrder": 15,
+          "wins": 3,
+          "losses": 9,
+          "ties": 0,
+          "pct": 0.25,
+          "differential": -65,
+          "pointsFor": 244,
+          "pointsAgainst": 309
         }
       ]
     },
@@ -5280,7 +5280,7 @@
         },
         {
           "team": "ARI",
-          "sourceOrder": 15,
+          "sourceOrder": 14,
           "wins": 3,
           "losses": 9,
           "ties": 0,
