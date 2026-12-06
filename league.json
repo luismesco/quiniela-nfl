@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T21:33:06.115Z",
-  "calendarUpdatedAt": "2026-12-06T21:32:51.052Z",
-  "standingsUpdatedAt": "2026-12-06T21:32:51.052Z",
+  "fetchedAt": "2026-12-06T21:33:22.321Z",
+  "calendarUpdatedAt": "2026-12-06T21:33:22.321Z",
+  "standingsUpdatedAt": "2026-12-06T21:33:22.321Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2871,7 +2871,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 0,
-      "homeScore": 6
+      "homeScore": 7
     },
     {
       "id": "2026_13_HOU_PIT",
