@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T21:01:35.924Z",
-  "calendarUpdatedAt": "2026-12-06T20:58:50.595Z",
-  "standingsUpdatedAt": "2026-12-06T20:58:50.595Z",
+  "fetchedAt": "2026-12-06T21:02:03.275Z",
+  "calendarUpdatedAt": "2026-12-06T21:02:03.275Z",
+  "standingsUpdatedAt": "2026-12-06T21:02:03.275Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5082,12 +5082,12 @@
           "team": "LAC",
           "sourceOrder": 15,
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "pct": 0.09090909,
-          "differential": -123,
-          "pointsFor": 178,
-          "pointsAgainst": 301
+          "pct": 0.083333336,
+          "differential": -131,
+          "pointsFor": 190,
+          "pointsAgainst": 321
         }
       ]
     },
