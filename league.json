@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T23:49:38.443Z",
-  "calendarUpdatedAt": "2026-12-06T23:45:02.128Z",
-  "standingsUpdatedAt": "2026-12-06T23:45:02.128Z",
+  "fetchedAt": "2026-12-06T23:49:58.350Z",
+  "calendarUpdatedAt": "2026-12-06T23:49:58.350Z",
+  "standingsUpdatedAt": "2026-12-06T23:49:58.350Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2855,7 +2855,7 @@
       "venue": "U.S. Bank Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 9,
+      "awayScore": 11,
       "homeScore": 27
     },
     {
