@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T23:30:22.824Z",
+  "fetchedAt": "2026-12-06T23:31:08.138Z",
   "calendarUpdatedAt": "2026-12-06T23:30:22.824Z",
   "standingsUpdatedAt": "2026-12-06T23:30:22.824Z",
   "standingsSource": "ESPN",
@@ -2870,7 +2870,7 @@
       "venue": "Gillette Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 10,
+      "awayScore": 16,
       "homeScore": 23
     },
     {
