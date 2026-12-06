@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T20:13:48.784Z",
+  "fetchedAt": "2026-12-06T20:16:04.698Z",
   "calendarUpdatedAt": "2026-12-06T20:13:48.784Z",
   "standingsUpdatedAt": "2026-12-06T20:13:48.784Z",
   "standingsSource": "ESPN",
@@ -2810,7 +2810,7 @@
       "venue": "Nissan Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 10,
+      "awayScore": 17,
       "homeScore": 20
     },
     {
