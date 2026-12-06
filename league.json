@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T20:40:50.958Z",
+  "fetchedAt": "2026-12-06T20:42:35.234Z",
   "calendarUpdatedAt": "2026-12-06T20:40:50.958Z",
   "standingsUpdatedAt": "2026-12-06T20:40:50.958Z",
   "standingsSource": "ESPN",
@@ -2721,7 +2721,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 17,
-      "homeScore": 2
+      "homeScore": 8
     },
     {
       "id": "2026_13_JAX_CHI",
