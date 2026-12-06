@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T19:38:49.147Z",
+  "fetchedAt": "2026-12-06T19:39:04.184Z",
   "calendarUpdatedAt": "2026-12-06T19:38:49.147Z",
   "standingsUpdatedAt": "2026-12-06T19:38:49.147Z",
   "standingsSource": "ESPN",
@@ -2750,7 +2750,7 @@
       "venue": "Huntington Bank Field",
       "neutral": false,
       "status": "live",
-      "awayScore": 7,
+      "awayScore": 10,
       "homeScore": 14
     },
     {
