@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T21:05:51.978Z",
+  "fetchedAt": "2026-12-06T21:06:05.691Z",
   "calendarUpdatedAt": "2026-12-06T21:05:51.978Z",
   "standingsUpdatedAt": "2026-12-06T21:05:51.978Z",
   "standingsSource": "ESPN",
@@ -2839,9 +2839,9 @@
       "timeTbd": false,
       "venue": "Empower Field at Mile High",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_13_CAR_MIN",
