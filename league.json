@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T20:58:35.515Z",
-  "calendarUpdatedAt": "2026-12-06T20:57:50.965Z",
-  "standingsUpdatedAt": "2026-12-06T20:57:50.965Z",
+  "fetchedAt": "2026-12-06T20:58:50.595Z",
+  "calendarUpdatedAt": "2026-12-06T20:58:50.595Z",
+  "standingsUpdatedAt": "2026-12-06T20:58:50.595Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4930,7 +4930,7 @@
         },
         {
           "team": "MIA",
-          "sourceOrder": 13,
+          "sourceOrder": 14,
           "wins": 1,
           "losses": 10,
           "ties": 0,
@@ -5030,14 +5030,14 @@
         },
         {
           "team": "TEN",
-          "sourceOrder": 15,
-          "wins": 1,
+          "sourceOrder": 13,
+          "wins": 2,
           "losses": 10,
           "ties": 0,
-          "pct": 0.09090909,
-          "differential": -110,
-          "pointsFor": 217,
-          "pointsAgainst": 327
+          "pct": 0.16666667,
+          "differential": -103,
+          "pointsFor": 244,
+          "pointsAgainst": 347
         }
       ]
     },
@@ -5080,7 +5080,7 @@
         },
         {
           "team": "LAC",
-          "sourceOrder": 14,
+          "sourceOrder": 15,
           "wins": 1,
           "losses": 10,
           "ties": 0,
@@ -5110,12 +5110,12 @@
           "team": "WAS",
           "sourceOrder": 9,
           "wins": 5,
-          "losses": 5,
+          "losses": 6,
           "ties": 1,
-          "pct": 0.5,
-          "differential": -15,
-          "pointsFor": 245,
-          "pointsAgainst": 260
+          "pct": 0.45833334,
+          "differential": -22,
+          "pointsFor": 265,
+          "pointsAgainst": 287
         },
         {
           "team": "DAL",
@@ -5209,13 +5209,13 @@
         {
           "team": "TB",
           "sourceOrder": 12,
-          "wins": 3,
+          "wins": 4,
           "losses": 8,
           "ties": 0,
-          "pct": 0.27272728,
-          "differential": -4,
-          "pointsFor": 243,
-          "pointsAgainst": 247
+          "pct": 0.33333334,
+          "differential": 4,
+          "pointsFor": 263,
+          "pointsAgainst": 259
         },
         {
           "team": "ATL",
