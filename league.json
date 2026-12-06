@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T19:27:03.851Z",
-  "calendarUpdatedAt": "2026-12-06T19:26:48.978Z",
-  "standingsUpdatedAt": "2026-12-06T19:26:48.978Z",
+  "fetchedAt": "2026-12-06T19:27:17.270Z",
+  "calendarUpdatedAt": "2026-12-06T19:27:17.270Z",
+  "standingsUpdatedAt": "2026-12-06T19:27:17.270Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2736,7 +2736,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 9,
-      "homeScore": 6
+      "homeScore": 7
     },
     {
       "id": "2026_13_CIN_CLE",
