@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T20:16:21.775Z",
+  "fetchedAt": "2026-12-06T20:20:04.843Z",
   "calendarUpdatedAt": "2026-12-06T20:16:21.775Z",
   "standingsUpdatedAt": "2026-12-06T20:16:21.775Z",
   "standingsSource": "ESPN",
@@ -2720,7 +2720,7 @@
       "venue": "Mercedes-Benz Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 7,
+      "awayScore": 13,
       "homeScore": 2
     },
     {
@@ -2765,7 +2765,7 @@
       "venue": "Caesars Superdome",
       "neutral": false,
       "status": "live",
-      "awayScore": 20,
+      "awayScore": 26,
       "homeScore": 13
     },
     {
