@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T19:59:49.397Z",
+  "fetchedAt": "2026-12-06T20:00:35.108Z",
   "calendarUpdatedAt": "2026-12-06T19:59:49.397Z",
   "standingsUpdatedAt": "2026-12-06T19:59:49.397Z",
   "standingsSource": "ESPN",
@@ -2765,7 +2765,7 @@
       "venue": "Caesars Superdome",
       "neutral": false,
       "status": "live",
-      "awayScore": 13,
+      "awayScore": 20,
       "homeScore": 13
     },
     {
