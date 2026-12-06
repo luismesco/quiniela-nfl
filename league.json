@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T23:11:25.835Z",
+  "fetchedAt": "2026-12-06T23:16:07.810Z",
   "calendarUpdatedAt": "2026-12-06T23:11:25.835Z",
   "standingsUpdatedAt": "2026-12-06T23:11:25.835Z",
   "standingsSource": "ESPN",
@@ -2826,7 +2826,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 35,
-      "homeScore": 20
+      "homeScore": 26
     },
     {
       "id": "2026_13_MIA_DEN",
