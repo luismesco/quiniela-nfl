@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T21:15:05.880Z",
-  "calendarUpdatedAt": "2026-12-06T21:14:51.066Z",
-  "standingsUpdatedAt": "2026-12-06T21:14:51.066Z",
+  "fetchedAt": "2026-12-06T21:15:21.868Z",
+  "calendarUpdatedAt": "2026-12-06T21:15:21.868Z",
+  "standingsUpdatedAt": "2026-12-06T21:15:21.868Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4947,7 +4947,7 @@
       "teams": [
         {
           "team": "CIN",
-          "sourceOrder": 3,
+          "sourceOrder": 2,
           "wins": 8,
           "losses": 3,
           "ties": 0,
@@ -4997,14 +4997,14 @@
       "teams": [
         {
           "team": "JAX",
-          "sourceOrder": 2,
+          "sourceOrder": 4,
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "pct": 0.72727275,
-          "differential": 137,
-          "pointsFor": 324,
-          "pointsAgainst": 187
+          "pct": 0.6666667,
+          "differential": 119,
+          "pointsFor": 333,
+          "pointsAgainst": 214
         },
         {
           "team": "HOU",
@@ -5058,7 +5058,7 @@
         },
         {
           "team": "DEN",
-          "sourceOrder": 4,
+          "sourceOrder": 3,
           "wins": 8,
           "losses": 3,
           "ties": 0,
@@ -5148,13 +5148,13 @@
         {
           "team": "CHI",
           "sourceOrder": 1,
-          "wins": 9,
+          "wins": 10,
           "losses": 2,
           "ties": 0,
-          "pct": 0.8181818,
-          "differential": 69,
-          "pointsFor": 301,
-          "pointsAgainst": 232
+          "pct": 0.8333333,
+          "differential": 87,
+          "pointsFor": 328,
+          "pointsAgainst": 241
         },
         {
           "team": "DET",
