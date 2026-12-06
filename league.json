@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-06T20:40:05.281Z",
-  "calendarUpdatedAt": "2026-12-06T20:35:21.752Z",
-  "standingsUpdatedAt": "2026-12-06T20:35:21.752Z",
+  "fetchedAt": "2026-12-06T20:40:25.427Z",
+  "calendarUpdatedAt": "2026-12-06T20:40:25.427Z",
+  "standingsUpdatedAt": "2026-12-06T20:40:25.427Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2811,7 +2811,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 17,
-      "homeScore": 26
+      "homeScore": 27
     },
     {
       "id": "2026_13_PHI_ARI",
