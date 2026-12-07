@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-07T00:41:09.337Z",
-  "calendarUpdatedAt": "2026-12-07T00:35:53.709Z",
-  "standingsUpdatedAt": "2026-12-07T00:35:53.709Z",
+  "fetchedAt": "2026-12-07T00:41:23.794Z",
+  "calendarUpdatedAt": "2026-12-07T00:41:23.794Z",
+  "standingsUpdatedAt": "2026-12-07T00:41:23.794Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5170,13 +5170,13 @@
         {
           "team": "MIN",
           "sourceOrder": 3,
-          "wins": 8,
+          "wins": 9,
           "losses": 3,
           "ties": 0,
-          "pct": 0.72727275,
-          "differential": 39,
-          "pointsFor": 214,
-          "pointsAgainst": 175
+          "pct": 0.75,
+          "differential": 52,
+          "pointsFor": 244,
+          "pointsAgainst": 192
         },
         {
           "team": "GB",
@@ -5197,14 +5197,14 @@
       "teams": [
         {
           "team": "CAR",
-          "sourceOrder": 7,
+          "sourceOrder": 8,
           "wins": 6,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pct": 0.54545456,
-          "differential": 3,
-          "pointsFor": 292,
-          "pointsAgainst": 289
+          "pct": 0.5,
+          "differential": -10,
+          "pointsFor": 309,
+          "pointsAgainst": 319
         },
         {
           "team": "TB",
@@ -5269,7 +5269,7 @@
         },
         {
           "team": "SEA",
-          "sourceOrder": 8,
+          "sourceOrder": 7,
           "wins": 6,
           "losses": 5,
           "ties": 0,
