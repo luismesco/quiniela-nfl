@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-07T03:04:41.985Z",
+  "fetchedAt": "2026-12-07T03:07:25.479Z",
   "calendarUpdatedAt": "2026-12-07T03:04:41.985Z",
   "standingsUpdatedAt": "2026-12-07T03:04:41.985Z",
   "standingsSource": "ESPN",
@@ -2885,7 +2885,7 @@
       "venue": "Acrisure Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 3,
+      "awayScore": 9,
       "homeScore": 7
     },
     {
