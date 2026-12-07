@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-07T00:04:38.729Z",
-  "calendarUpdatedAt": "2026-12-07T00:01:54.535Z",
-  "standingsUpdatedAt": "2026-12-07T00:01:54.535Z",
+  "fetchedAt": "2026-12-07T00:04:54.118Z",
+  "calendarUpdatedAt": "2026-12-07T00:04:54.118Z",
+  "standingsUpdatedAt": "2026-12-07T00:04:54.118Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4932,12 +4932,12 @@
           "team": "MIA",
           "sourceOrder": 15,
           "wins": 1,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "pct": 0.09090909,
-          "differential": -104,
-          "pointsFor": 169,
-          "pointsAgainst": 273
+          "pct": 0.083333336,
+          "differential": -135,
+          "pointsFor": 179,
+          "pointsAgainst": 314
         }
       ]
     },
@@ -5057,8 +5057,19 @@
           "pointsAgainst": 321
         },
         {
-          "team": "KC",
+          "team": "DEN",
           "sourceOrder": 2,
+          "wins": 9,
+          "losses": 3,
+          "ties": 0,
+          "pct": 0.75,
+          "differential": 35,
+          "pointsFor": 282,
+          "pointsAgainst": 247
+        },
+        {
+          "team": "KC",
+          "sourceOrder": 3,
           "wins": 9,
           "losses": 3,
           "ties": 0,
@@ -5066,17 +5077,6 @@
           "differential": 112,
           "pointsFor": 298,
           "pointsAgainst": 186
-        },
-        {
-          "team": "DEN",
-          "sourceOrder": 3,
-          "wins": 8,
-          "losses": 3,
-          "ties": 0,
-          "pct": 0.72727275,
-          "differential": 4,
-          "pointsFor": 241,
-          "pointsAgainst": 237
         },
         {
           "team": "LV",
