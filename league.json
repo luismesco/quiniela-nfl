@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-07T01:21:09.601Z",
+  "fetchedAt": "2026-12-07T01:23:23.621Z",
   "calendarUpdatedAt": "2026-12-07T01:21:09.601Z",
   "standingsUpdatedAt": "2026-12-07T01:21:09.601Z",
   "standingsSource": "ESPN",
@@ -2884,9 +2884,9 @@
       "timeTbd": false,
       "venue": "Acrisure Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_13_DAL_SEA",
