@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-07T00:35:39.149Z",
-  "calendarUpdatedAt": "2026-12-07T00:31:24.860Z",
-  "standingsUpdatedAt": "2026-12-07T00:31:24.860Z",
+  "fetchedAt": "2026-12-07T00:35:53.709Z",
+  "calendarUpdatedAt": "2026-12-07T00:35:53.709Z",
+  "standingsUpdatedAt": "2026-12-07T00:35:53.709Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4910,23 +4910,23 @@
           "team": "BUF",
           "sourceOrder": 2,
           "wins": 10,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "pct": 0.90909094,
-          "differential": 108,
-          "pointsFor": 326,
-          "pointsAgainst": 218
+          "pct": 0.8333333,
+          "differential": 106,
+          "pointsFor": 350,
+          "pointsAgainst": 244
         },
         {
           "team": "NE",
-          "sourceOrder": 9,
-          "wins": 6,
+          "sourceOrder": 8,
+          "wins": 7,
           "losses": 5,
           "ties": 0,
-          "pct": 0.54545456,
-          "differential": 4,
-          "pointsFor": 256,
-          "pointsAgainst": 252
+          "pct": 0.5833333,
+          "differential": 6,
+          "pointsFor": 282,
+          "pointsAgainst": 276
         },
         {
           "team": "NYJ",
@@ -4969,7 +4969,7 @@
         },
         {
           "team": "CLE",
-          "sourceOrder": 8,
+          "sourceOrder": 9,
           "wins": 7,
           "losses": 5,
           "ties": 0,
