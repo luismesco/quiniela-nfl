@@ -121,3 +121,18 @@
  .group-game-teams img{flex:0 0 1.35rem;width:1.35rem;height:1.35rem}
 }
 @media print{.floating-functions{display:none}}
+
+.round-winner-card{
+ display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .85rem;margin:0 0 1rem;padding:.75rem 1rem;
+ border:1px solid var(--line);border-left:3px solid var(--green);border-radius:.7rem;background:#fff;
+}
+.round-winner-card>svg{flex:0 0 1.4rem;width:1.4rem;height:1.4rem;color:var(--green)}
+.round-winner-card>div{flex:1 1 9rem;min-width:0;display:grid;gap:.1rem}
+.round-winner-card strong{font:700 1.25rem/1.25 Condensed,sans-serif}
+.round-winner-card span{font-size:.75rem;color:var(--muted)}
+.round-winner-card .small-button{min-height:2.75rem;font-size:.77rem}
+#round-winner-banner:not([hidden]){padding-top:.65rem}
+@media(max-width:400px){
+ .round-winner-card{padding:.6rem .65rem;gap:.4rem .55rem}
+ .round-winner-card .small-button{padding:.45rem .55rem}
+}

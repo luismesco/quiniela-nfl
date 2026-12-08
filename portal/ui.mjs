@@ -16,7 +16,7 @@ const initials=n=>n.split(/\s+/).slice(0,2).map(s=>s[0]).join('').toUpperCase();
 const fmt=(s,opt={})=>s?new Date(s).toLocaleString('es-MX',{timeZone:'America/Mexico_City',...opt}):'Por confirmar';
 const day=s=>fmt(s,{weekday:'long',day:'numeric',month:'long'});
 const hour=s=>fmt(s,{hour:'2-digit',minute:'2-digit',hour12:false});
-let auth=null,csrf='',bundle=null,data=null,view='picks',round=null,draft={},dirty=false,timer=null,requesting=false,conference='all',calendar={phase:'REG',week:'all',team:'all'},toastTimer=null,deadlineTimer=null,serverClock=null;
+let auth=null,csrf='',bundle=null,data=null,view='picks',round=null,draft={},dirty=false,timer=null,requesting=false,conference='all',calendar={phase:'REG',week:'all',team:'all'},toastTimer=null,deadlineTimer=null,transitionTimer=null,serverClock=null;
 let rankingRange='week',statsPeriod='all',statsOrder='correct';
 let activeGame=null,activeGameRound=null,gameDetailEpoch=0;
 let modeChanging=false,loadEpoch=0,loadPromise=null;
@@ -65,7 +65,7 @@ async function changePassword(e,first=false){
  try{if(values.password!==values.repeat)throw Error('Las contraseñas nuevas no coinciden.');f.querySelector('button').disabled=true;const result=await api('/api/password',{method:'POST',body:JSON.stringify(values)});csrf=result.csrf;auth=await api('/api/me');auth.user.mustChange=false;toast(adminSandbox?'Contraseña cambiada sólo en la prueba.':'Tu contraseña personal está lista.');if(first)await enter();else f.reset();}
  catch(exc){error.hidden=false;error.textContent=exc.message;}finally{f.querySelector('button').disabled=false;}
 }
-async function logout(){if(dirty&&!confirm('Tienes elecciones sin guardar. ¿Quieres cerrar sesión?'))return;if(adminSandbox){await switchSandbox('exit');return;}try{await api('/api/logout',{method:'POST',body:'{}'});}catch{}auth=null;csrf='';dirty=false;bundle=null;serverClock=null;clearTimeout(deadlineTimer);showLogin();}
+async function logout(){if(dirty&&!confirm('Tienes elecciones sin guardar. ¿Quieres cerrar sesión?'))return;if(adminSandbox){await switchSandbox('exit');return;}try{await api('/api/logout',{method:'POST',body:'{}'});}catch{}auth=null;csrf='';dirty=false;bundle=null;serverClock=null;round=null;clearTimeout(deadlineTimer);clearTimeout(transitionTimer);showLogin();}
 async function enter(){
  $('#entry').hidden=true;$('#portal').hidden=false;view=user()?.role!=='test'&&new URLSearchParams(location.search).get('seccion')==='estadisticas'?'group-stats':'picks';if(isLayoutPreview()&&!adminSandbox)await switchSandbox('start');else await load(true);
 }
@@ -85,7 +85,11 @@ function nav(){
 function roundTitle(r){return `${r.phase==='POST'?'Playoffs · ronda':'Semana'} ${r.week} · ${r.season}`;}
 function header(){
  const s=summary(data),own=score(me(),data.games),dates=data.games.map(g=>g.start).filter(Boolean).sort();
- $('#round-select').innerHTML=bundle.rounds.map(r=>`<option value="${esc(r.id)}" ${data.roundId===r.id?'selected':''}>${esc(roundTitle(r))}</option>`).join('');
+ const active=bundle.rounds.find(r=>r.id===(bundle.defaultRoundId||data.roundId));
+ const automatic='<option value="">'+esc(active?roundTitle(active)+' (vigente)':'Jornada vigente')+'</option>';
+ $('#round-select').innerHTML=automatic+bundle.rounds.map(r=>`<option value="${esc(r.id)}">${esc(roundTitle(r))}</option>`).join('');
+ $('#round-select').value=round||'';
+ renderRoundWinner();
  $('#greeting').textContent=`HOLA, ${user().name.toUpperCase()}. ESTA ES TU JORNADA.`;
  $('#page-title').innerHTML=`${data.phase==='POST'?'Playoffs':'Semana'} <span>${String(data.week).padStart(2,'0')}.</span>`;
  $('#hero-text').textContent=s.settled?'Así terminó la carrera por la bolsa.':own.complete?(data.captureClosed?'Tu quiniela está completa. El plazo de cambios ya cerró.':'Tu quiniela está completa. Puedes ajustarla antes del cierre de la jornada.'):'Una semana de fútbol. Tus elecciones, en un solo lugar.';
@@ -97,6 +101,36 @@ function header(){
  $('#live-dot').className='sync-dot '+(s.live?'ok':'');
  if(data.testMode){$('#hero-text').textContent='Cuenta de prueba. Tus elecciones se guardan por separado y no participan en la bolsa.';$('#pot-detail').textContent='Sin aportación · fuera de competencia';$('#my-name').innerHTML=`${esc(user().name)}<small>Cuenta de prueba</small>`;}
 }
+function roundWinnerCard(result){
+ const champions=result.winners.map(p=>p.name).join(', ');
+ const hits=result.winners[0].correct;
+ return `<section class="round-winner-card" aria-label="Ganadores oficiales">${icon('trophy')}<div><span>${esc(roundTitle(result))} · ${result.winners.length===1?'Ganador':'Ganadores'}</span><strong>${esc(champions)}</strong><span>${hits} ${hits===1?'acierto':'aciertos'}</span></div><button type="button" class="small-button" data-result-round="${esc(result.id)}">Ver resultado</button></section>`;
+}
+function renderRoundWinner(){
+ const banner=$('#round-winner-banner'),transition=bundle?.roundTransition;
+ const result=transition?.latestResult,end=Date.parse(transition?.showUntil||'');
+ const now=serverClock?serverClock.epoch+performance.now()-serverClock.tick:NaN;
+ const showing=!!result&&(result.id===bundle.defaultRoundId||end>now);
+ banner.hidden=!showing;
+ const mark=showing?JSON.stringify(result):'';
+ if(banner.dataset.result!==mark){banner.dataset.result=mark;banner.innerHTML=showing?roundWinnerCard(result):'';}
+}
+function scheduleRoundTransition(){
+ clearTimeout(transitionTimer);
+ if(!serverClock||!bundle?.roundTransition)return;
+ const now=serverClock.epoch+performance.now()-serverClock.tick;
+ const boundaries=[bundle.roundTransition.showUntil, ...(!round?[bundle.roundTransition.nextOpensAt]:[])];
+ const next=Math.min(...boundaries.map(value=>Date.parse(value||'')).filter(value=>value>now));
+ if(Number.isFinite(next))transitionTimer=setTimeout(()=>{renderRoundWinner();load();},Math.min(2147483647,next-now+50));
+}
+async function changeRound(id,showResults=false){
+ if(dirty&&!confirm('Tienes elecciones sin guardar. ¿Cambiar de jornada?')){$('#round-select').value=round||'';return;}
+ dirty=false;
+ round=id||null;
+ if(showResults){view='ranking';rankingRange='week';}
+ closeTools();
+ await load(true);
+}
 async function load(force=false){
  if(requesting)return force?loadPromise:false;
  if(dirty&&!force)return false;
@@ -104,7 +138,13 @@ async function load(force=false){
  loadPromise=(async()=>{
   try{const next=await api('/api/state'+(round?'?round='+encodeURIComponent(round):''));if(epoch!==loadEpoch)return false;
    if(!!next.data.adminSandbox!==adminSandbox)throw Error('El modo solicitado no coincide con la jornada. Vuelve a cargar.');
-   bundle=next;data=bundle.data;serverClock={epoch:Date.parse(bundle.serverTime),tick:performance.now()};scheduleCaptureClose();auth.user=bundle.user;csrf=bundle.csrf;round=data.roundId;calendar.week=calendar.week==='all'?String(data.week):calendar.week;if(!dirty)draft={...me().choices};nav();header();await render();if($('#detail').open&&activeGame){await openGameChoices(activeGame,activeGameRound);}return true;
+   if(dirty&&data&&data.roundId!==next.data.roundId)return false;
+   const previous=data;
+   bundle=next;data=bundle.data;serverClock={epoch:Date.parse(bundle.serverTime),tick:performance.now()};
+   scheduleCaptureClose();scheduleRoundTransition();auth.user=bundle.user;csrf=bundle.csrf;
+   if(calendar.week==='all'||previous&&previous.roundId!==data.roundId&&calendar.week===String(previous.week))calendar.week=String(data.week);
+   if(!dirty)draft={...me().choices};
+   nav();header();await render();if($('#detail').open&&activeGame){await openGameChoices(activeGame,activeGameRound);}return true;
   }catch(e){toast(e.message);return false;}finally{requesting=false;clearTimeout(timer);if(auth?.user&&!auth.user.mustChange&&!modeChanging)timer=setTimeout(()=>load(),data?.games.some(g=>g.status==='live')?30000:300000);}
  })();return loadPromise;
 }
@@ -217,6 +257,7 @@ function historicalRanking(){
 }
 function groupStatsView(){
  const scores=bundle.historicalScores||[],awards=bundle.historicalAwards||[];
+ const latest=bundle.roundTransition?.latestResult;
  const years=[...new Set([...scores,...awards].map(row=>row.season))].sort((a,b)=>b-a);
  const grouped=new Map();
  const summaryRow=row=>{
@@ -245,6 +286,7 @@ function groupStatsView(){
  const dropdown=(id,options,value)=>`<select id="${id}">${options.map(([key,label])=>`<option value="${key}" ${value===key?'selected':''}>${label}</option>`).join('')}</select>`;
  const table=sorted.map(row=>`<tr><th scope="row">${esc(row.name)}</th><td>${row.rounds}</td><td>${row.correct}</td><td>${row.wins}</td><td>${row.solo}</td><td><strong>${money(row.prize)}</strong></td></tr>`).join('');
  return heading('','Estadísticas del grupo','Aciertos confirmados y jornadas ganadas desde el inicio del registro.')+
+  (latest&&$('#round-winner-banner').hidden?roundWinnerCard(latest):'')+
   `<div class="group-stats-controls"><label>Periodo ${dropdown('stats-period',[['all','Todo el historial'],...years.map(year=>[String(year),`Temporada ${year}`])],statsPeriod)}</label><label>Ordenar por ${dropdown('stats-order',modes,statsOrder)}</label></div>`+
   (rows.length?`<div class="group-stats-leaders">${cards}</div><div class="historical-table group-stats-table" role="region" aria-label="Estadísticas por participante" tabindex="0"><table><thead><tr><th scope="col">Participante</th><th scope="col">Jornadas</th><th scope="col">Aciertos</th><th scope="col">Ganadas</th><th scope="col">En solitario</th><th scope="col">Bolsa ganada</th></tr></thead><tbody>${table}</tbody></table></div><p class="source-status">Cada primer lugar cuenta como una victoria, incluso si se comparte. La bolsa ganada suma la parte asignada de cada bolsa prevista. Los pagos entregados pueden diferir.</p>`:'<p class="empty-box">Todavía no hay resultados registrados en este periodo.</p>');
 }
@@ -322,6 +364,7 @@ document.addEventListener('click',async e=>{
  const treasury=e.target.closest('[data-treasurer]');if(treasury){closeTools();await openTreasurer({api,roundId:data.roundId,isAdmin:user().role==='admin',toast,onUpdate:d=>{data.treasurer=d;render();}});return;}
  const companion=e.target.closest('[data-companion]');if(companion){closeTools();await openCompanion(companion.dataset.companion,{api,userId:user().id,roundId:data.roundId,dirty,toast});return;}
  const layout=e.target.closest('[data-board-layout]');if(layout&&view==='board'&&!data.testMode){boardLayout=layout.dataset.boardLayout==='matrix'?'matrix':'cards';await render();document.querySelector(`[data-board-layout="${boardLayout}"]`)?.focus();return;}
+ const winnerLink=e.target.closest('[data-result-round]');if(winnerLink){await changeRound(winnerLink.dataset.resultRound,true);return;}
  const n=e.target.closest('[data-view]');if(n){if(dirty&&n.dataset.view!=='picks'&&!confirm('Tienes cambios sin guardar. ¿Quieres salir de Mi quiniela?'))return;if(dirty&&n.dataset.view!=='picks'){dirty=false;draft={...me().choices};}closeTools();view=n.dataset.view;
   const url=new URL(location.href);
   if(view==='group-stats')url.searchParams.set('seccion','estadisticas');else url.searchParams.delete('seccion');
@@ -337,7 +380,7 @@ document.addEventListener('click',async e=>{
 document.addEventListener('change',async e=>{
  const t=e.target;
  if(t.type==='radio'&&t.closest('#picks-form')){draft[t.name]=t.value;dirty=true;$('#save-picks').disabled=false;$('#save-label').textContent='Tienes cambios sin guardar';$('#pick-count').textContent=`${Object.keys(draft).length}/${data.games.length} elecciones`;$('#pick-progress').style.width=Object.keys(draft).length/data.games.length*100+'%';return;}
- if(t.id==='round-select'){if(dirty&&!confirm('Tienes elecciones sin guardar. ¿Cambiar de jornada?')){t.value=data.roundId;return;}dirty=false;round=t.value;closeTools();await load(true);return;}
+ if(t.id==='round-select'){await changeRound(t.value);return;}
  if(t.id==='comparison-game-select'&&t.value){
   const table=$('#group-comparison'),column=[...table.querySelectorAll('[data-comparison-column]')].find(cell=>cell.dataset.comparisonColumn===t.value);
   if(column){

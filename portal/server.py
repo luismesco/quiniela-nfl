@@ -74,6 +74,33 @@ def historical_awards(conn):
     """)]
 
 
+def latest_official_result(conn):
+    row = conn.execute("""
+        WITH latest AS (
+            SELECT id, season, week, settled, ROW_NUMBER() OVER (
+                PARTITION BY season, week ORDER BY observed_at DESC, id DESC
+            ) AS recency
+            FROM observations
+        )
+        SELECT o.payload
+        FROM latest l JOIN observations o ON o.id = l.id
+        WHERE l.recency = 1 AND l.settled = 1
+        ORDER BY l.season DESC, l.week DESC
+        LIMIT 1
+    """).fetchone()
+    if not row:
+        return None
+    event = json.loads(row['payload'])
+    phase = event.get('phase', 'POST' if event['week'] > 100 else 'REG')
+    week = event['week'] - 100 if phase == 'POST' else event['week']
+    winners = [{'name': p['name'], 'correct': p['correct']} for p in event['rows']
+               if p['id'] in event['winners']]
+    if not winners:
+        return None
+    return {'id': round_id(event['season'], phase, week), 'season': event['season'],
+            'phase': phase, 'week': week, 'winners': winners}
+
+
 def utcnow():
     return datetime.now(timezone.utc)
 
@@ -460,13 +487,32 @@ def create_app(config=None):
             if not row:
                 abort(404, 'No existe esa jornada.')
             return dict(row)
-        rows = conn.execute('''SELECT r.* FROM rounds r WHERE r.phase IN ('REG','POST') AND EXISTS
-              (SELECT 1 FROM games g WHERE g.round_id=r.id AND g.status NOT IN ('final','canceled') AND g.start IS NOT NULL)
+        rows = conn.execute('''SELECT r.*, EXISTS(
+                  SELECT 1 FROM games g WHERE g.round_id=r.id
+                    AND g.status NOT IN ('final','canceled') AND g.start IS NOT NULL
+              ) AS pending
+              FROM rounds r WHERE r.phase IN ('REG','POST')
+                AND EXISTS(SELECT 1 FROM games g WHERE g.round_id=r.id AND g.start IS NOT NULL)
               ORDER BY r.season,CASE r.phase WHEN 'REG' THEN 0 ELSE 1 END,r.week''').fetchall()
-        if rows:
-            return dict(rows[0])
-        row = conn.execute("SELECT * FROM rounds WHERE phase='REG' ORDER BY season DESC,week DESC LIMIT 1").fetchone()
-        return dict(row)
+        if not rows:
+            fallback = conn.execute("SELECT * FROM rounds WHERE phase='REG' ORDER BY season DESC,week DESC LIMIT 1").fetchone()
+            return dict(fallback)
+        current = next((row for row in rows if row['pending']), rows[-1])
+        if not (has_app_context() and getattr(g, 'admin_sandbox', False)):
+            now = app.config['NOW']()
+            # Once a later registration opens, a delayed earlier game must not
+            # pull the portal back, including after the later deadline.
+            for index in range(len(rows) - 1, -1, -1):
+                row = rows[index]
+                opens = epoch(capture_window(conn, row['id'])['opensAt'])
+                if opens is None or opens > now:
+                    continue
+                current = row if row['pending'] else next(
+                    (candidate for candidate in rows[index + 1:] if candidate['pending']), row)
+                break
+        result = dict(current)
+        result.pop('pending')
+        return result
 
     def state(conn, rid, sandbox=False):
         r = selected_round(conn, rid)
@@ -531,11 +577,31 @@ def create_app(config=None):
     from portal.admin_sandbox import register_admin_sandbox
     register_admin_sandbox(app, db, directory, selected_round, cache_set, audit, admin)
 
+    def round_transition(conn, rounds, current_id, now):
+        latest = latest_official_result(conn)
+        ids = [r['id'] for r in rounds if r['firstGame']]
+        if current_id not in ids:
+            return {'latestResult': latest, 'showUntil': None, 'nextOpensAt': None}
+        current_index = ids.index(current_id)
+        next_opens = None
+        if current_index + 1 < len(ids):
+            next_opens = capture_window(conn, ids[current_index + 1])['opensAt']
+        show_until = None
+        if latest and current_index > 0 and latest['id'] == ids[current_index - 1]:
+            opens = capture_window(conn, current_id)['opensAt']
+            if opens:
+                end = datetime.fromisoformat(opens) + timedelta(days=1)
+                if now < end.timestamp():
+                    show_until = end.isoformat()
+        return {'latestResult': latest, 'showUntil': show_until, 'nextOpensAt': next_opens}
+
     @app.get('/api/state')
     def get_state():
         with db() as conn:
             sandbox = g.user['role'] == 'test'
-            data = state(conn, request.args.get('round'), sandbox)
+            requested = request.args.get('round')
+            default_round = selected_round(conn)
+            data = state(conn, requested or default_round['id'], sandbox)
             if not sandbox:
                 data['treasurer'] = treasurer_state(conn, data['roundId'])
                 data['contributionAccess'] = contribution_access(conn, data['roundId'])
@@ -562,10 +628,14 @@ def create_app(config=None):
             history = {'schema':1,'author':AUTHOR,'events':[json.loads(r[0]) for r in conn.execute('SELECT payload FROM observations WHERE season=? AND week=? ORDER BY observed_at DESC LIMIT 10', (data['season'],data['week'] if data['phase']=='REG' else data['week']+100))][::-1]}
             if sandbox:
                 history['events'] = []
+            now = app.config['NOW']()
+            transition = None if sandbox or g.admin_sandbox else round_transition(conn, rounds, default_round['id'], now)
             return jsonify(data=data, rounds=rounds, league=cache_get(conn,'league'), history=history,
+                           defaultRoundId=default_round['id'], roundTransition=transition,
                            historicalScores=[] if sandbox else historical_scores(conn),
                            historicalAwards=[] if sandbox else historical_awards(conn),
-                           user=user_json(g.user), csrf=g.session['csrf'], unread=unread, serverTime=stamp())
+                           user=user_json(g.user), csrf=g.session['csrf'], unread=unread,
+                           serverTime=datetime.fromtimestamp(now, timezone.utc).isoformat())
 
     @app.put('/api/picks')
     def save_picks():
