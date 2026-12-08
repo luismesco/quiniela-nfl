@@ -28,6 +28,28 @@ AUTHOR = 'Luis Montañez Escobar'
 TERMINAL = ('final', 'canceled')
 
 
+def historical_scores(conn):
+    """Count each saved pick once against a confirmed result."""
+    return [dict(row) for row in conn.execute("""
+        SELECT u.id, u.name, r.season,
+               SUM(CASE
+                   WHEN g.away_score = g.home_score THEN p.choice = 'TIE'
+                   WHEN g.away_score > g.home_score THEN p.choice = g.away
+                   ELSE p.choice = g.home
+               END) AS correct,
+               COUNT(DISTINCT r.id) AS rounds,
+               MIN(r.week) AS first_week
+          FROM picks p
+          JOIN users u ON u.id = p.user_id
+          JOIN games g ON g.id = p.game_id
+          JOIN rounds r ON r.id = g.round_id
+         WHERE u.role != 'test' AND r.phase IN ('REG', 'POST')
+           AND g.status = 'final'
+           AND g.away_score IS NOT NULL AND g.home_score IS NOT NULL
+         GROUP BY u.id, u.name, r.season
+    """)]
+
+
 def utcnow():
     return datetime.now(timezone.utc)
 
@@ -517,6 +539,7 @@ def create_app(config=None):
             if sandbox:
                 history['events'] = []
             return jsonify(data=data, rounds=rounds, league=cache_get(conn,'league'), history=history,
+                           historicalScores=[] if sandbox else historical_scores(conn),
                            user=user_json(g.user), csrf=g.session['csrf'], unread=unread, serverTime=stamp())
 
     @app.put('/api/picks')

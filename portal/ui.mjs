@@ -17,6 +17,7 @@ const fmt=(s,opt={})=>s?new Date(s).toLocaleString('es-MX',{timeZone:'America/Me
 const day=s=>fmt(s,{weekday:'long',day:'numeric',month:'long'});
 const hour=s=>fmt(s,{hour:'2-digit',minute:'2-digit',hour12:false});
 let auth=null,csrf='',bundle=null,data=null,view='picks',round=null,draft={},dirty=false,timer=null,requesting=false,conference='all',calendar={phase:'REG',week:'all',team:'all'},toastTimer=null,deadlineTimer=null,serverClock=null;
+let rankingRange='week';
 let activeGame=null,activeGameRound=null,gameDetailEpoch=0;
 let modeChanging=false,loadEpoch=0,loadPromise=null;
 let adminSandbox=sessionStorage.getItem('qf-admin-sandbox')==='prueba';
@@ -28,6 +29,8 @@ const user=()=>auth?.user||bundle?.user;
 const compact=()=>compactEnabled(user());
 const isLayoutPreview=()=>previewEnabled(user(),location.search);
 const appPreview=()=>appPreviewEnabled(user(),location.search)&&data?.adminSandbox===true;
+const minimalLayout=()=>['admin','participant','test'].includes(user()?.role)&&new URLSearchParams(location.search).get('vista')==='simple';
+const appLayoutActive=()=>appPreview()||minimalLayout();
 const me=()=>data.participants.find(p=>p.id===user().id);
 const logo=t=>t==='TIE'?'/assets/empate.svg':`/assets/teams/${encodeURIComponent(t)}.svg`;
 const name=t=>t==='TIE'?'Empate':data.teams[t]?.name||t;
@@ -46,7 +49,7 @@ async function api(path,options={}){
  if(!response.ok)throw Error(result.error||'No pudimos completar la solicitud.');return result;
 }
 function showLogin(message=''){
- closeTools();$('#portal').classList.remove('compact-preview','app-preview');$('#preview-access').innerHTML='';adminSandbox=false;data=null;bundle=null;sessionStorage.removeItem('qf-admin-sandbox');
+ closeTools();$('#portal').classList.remove('compact-preview','app-preview');$('#preview-access').innerHTML='';adminSandbox=false;rankingRange='week';data=null;bundle=null;sessionStorage.removeItem('qf-admin-sandbox');
  clearTimeout(timer);$('#portal').hidden=true;$('#entry').hidden=false;
  $('#entry-body').innerHTML=`<span class="section-kicker">TU ACCESO AL GRUPO</span><h2>Vamos a la jornada.</h2><p>Usa los datos de tu tarjeta para entrar.</p><form id="login-form"><label for="username">Usuario<input id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="80"></label><label for="password">Contraseña<input type="password" id="password" name="password" autocomplete="current-password" required maxlength="72"></label><button class="primary-button full" type="submit">Entrar a mi quiniela <span aria-hidden="true">↗</span></button><p class="form-error" id="login-error" role="alert" ${message?'':'hidden'}>${esc(message)}</p></form><small>Si necesitas recuperar tu acceso, pide a Luis una contraseña temporal nueva.</small>`;
  $('#username').value=new URL(location.href).searchParams.get('usuario')||'';
@@ -72,8 +75,11 @@ function nav(){
  $('#mobile-nav').innerHTML=links.filter(x=>['picks','board','ranking','calendar','feedback'].includes(x[0])).map(([v,i,text])=>`<button class="${view===v?'active':''}" data-view="${v}" aria-current="${view===v?'page':'false'}">${icon(i)}<span>${portalSections.find(s=>s.id===v)?.short||text}</span></button>`).join('');
  $('#account-link').innerHTML=esc(user().name)+(user().role==='admin'&&bundle.unread?` · ${bundle.unread} ✉`:'');$('#my-avatar').textContent=initials(user().name);$('#my-name').innerHTML=`${esc(user().name)}<small>${user().role==='admin'?'Administración y participante':user().role==='test'?'Cuenta de prueba':'Participante'}</small>`;
  if(compact())$('#mobile-nav').innerHTML=$('#mobile-nav').innerHTML.replace(/<button[^>]*data-view="feedback"[\s\S]*?<\/button>/,'<button type="button" data-preview-more>'+icon('grid')+'<span>Más</span></button>');
- if(appPreview())$('#mobile-nav').innerHTML=appNavigation(view,icon);
- $('#preview-access').innerHTML=previewEntry(user(),appPreview());$('.topbar').classList.toggle('has-preview-access',!!$('#preview-access').textContent);
+ if(appLayoutActive())$('#mobile-nav').innerHTML=appNavigation(view,icon,user());
+ $('#layout-toggle').textContent=minimalLayout()?'Vista habitual':'Vista simple';
+ $('#layout-toggle').hidden=appPreview();
+ $('#preview-access').innerHTML=minimalLayout()?'':previewEntry(user(),appPreview());
+ $('.topbar').classList.toggle('has-preview-access',!!$('#preview-access').textContent);
  $('#view-label').textContent=links.find(x=>x[0]===view)?.[2]||'Mi cuenta';
 }
 function roundTitle(r){return `${r.phase==='POST'?'Playoffs · ronda':'Semana'} ${r.week} · ${r.season}`;}
@@ -183,7 +189,29 @@ function boardView(){
  const rows=standings(data);
  return heading('LA JORNADA, ENTRE TODOS','El grupo','Compara las elecciones en filas, o abre un partido o un nombre para ver su detalle.')+`<div class="comparison-controls"><span>${rows.length} participantes · ${data.games.length} partidos</span><div class="comparison-switch" role="group" aria-label="Forma de visualizar las elecciones">${[['cards','Personas','group-people'],['matrix','Comparar','group-comparison']].map(([key,label,id])=>`<button type="button" data-board-layout="${key}" aria-controls="${id}" aria-pressed="${boardLayout===key}">${label}</button>`).join('')}</div></div><div id="group-people" class="portal-board" ${boardLayout==='cards'?'':'hidden'}>${rows.map(p=>`<button class="portal-person" data-person="${esc(p.id)}"><span class="portal-person-top"><span class="avatar">${esc(initials(p.name))}</span><span class="person-names"><strong>${esc(p.name)} ${paid(p)}</strong><small>${p.submitted}/${data.games.length} elecciones · ${p.complete?'Completa':'Por completar'}</small></span><span class="score-number">${p.correct}<small> aciertos</small></span></span><span class="portal-picks">${data.games.map(g=>pickTag(p,g)).join('')}</span></button>`).join('')}</div>`+comparisonTable(rows)+`<p class="comparison-legend" ${boardLayout==='matrix'?'':'hidden'}>✓ Acierto · × Fallo · Sin marca: por jugar · — Sin elección. Los aciertos se confirman al finalizar. Desliza la tabla para ver todos los partidos.</p>`+gameChoices();
 }
-function rankingView(){const s=summary(data);return heading('LA CARRERA POR LA BOLSA','La clasificación','Los aciertos se confirman al terminar cada partido. Los empates en aciertos comparten puesto.')+raceView(data,bundle.history)+`<div class="portal-rank">${standings(data).map(p=>`<div class="portal-rank-row ${p.rank===1?'top':''}"><span class="rank-num">${p.rank??'—'}</span><span class="avatar">${esc(initials(p.name))}</span><div class="portal-rank-name"><strong>${esc(p.name)} ${paid(p)}</strong><small>${p.complete?'Quiniela completa':p.submitted+'/'+data.games.length+' elecciones · por completar'} · máximo ${p.max}</small></div><span class="score-number">${p.correct}</span></div>`).join('')}</div>${s.settled&&s.leader?`<div class="notice" style="margin-top:1rem">La bolsa prevista se reparte entre ${esc(s.leader.names.join(', '))}: <strong>${money(s.expectedPot/s.leader.names.length)} por persona</strong>, sujeta a liquidación de aportaciones.</div>`:''}`;}
+function rankingFilter(){
+ const years=[...new Set((bundle.historicalScores||[]).map(row=>row.season))].sort((a,b)=>b-a);
+ const options=[['week','Jornada seleccionada'],['all','Todo el historial'],...years.map(year=>[String(year),`Temporada ${year}`])];
+ return `<label class="ranking-filter" for="ranking-range">Periodo <select id="ranking-range">${options.map(([key,label])=>`<option value="${key}" ${rankingRange===key?'selected':''}>${label}</option>`).join('')}</select></label>`;
+}
+function historicalRanking(){
+ const grouped=new Map();
+ for(const row of bundle.historicalScores||[]){
+  if(rankingRange!=='all'&&String(row.season)!==rankingRange)continue;
+  const total=grouped.get(row.id)||{name:row.name,correct:0,rounds:0};
+  total.correct+=row.correct;
+  total.rounds+=row.rounds;
+  grouped.set(row.id,total);
+ }
+ const rows=[...grouped.values()].sort((a,b)=>b.correct-a.correct||a.name.localeCompare(b.name,'es'));
+ let rank=0;
+ const body=rows.map((row,i)=>{
+  if(i===0||rows[i-1].correct!==row.correct)rank=i+1;
+  return `<tr><td>${rank}</td><th scope="row">${esc(row.name)}</th><td>${row.rounds}</td><td><strong>${row.correct}</strong></td></tr>`;
+ }).join('');
+ return heading('','Histórico de aciertos','Suma los aciertos de los partidos finalizados desde la primera jornada registrada.')+rankingFilter()+(rows.length?`<div class="historical-table"><table aria-label="Clasificación por aciertos totales"><thead><tr><th scope="col">Lugar</th><th scope="col">Participante</th><th scope="col">Jornadas</th><th scope="col">Aciertos</th></tr></thead><tbody>${body}</tbody></table></div>`:'<p class="empty-box">Todavía no hay resultados finales registrados en este periodo.</p>');
+}
+function rankingView(){if(rankingRange!=='week')return historicalRanking();const s=summary(data);return heading('LA CARRERA POR LA BOLSA','La clasificación','Los aciertos se confirman al terminar cada partido. Los empates en aciertos comparten puesto.')+rankingFilter()+raceView(data,bundle.history)+`<div class="portal-rank">${standings(data).map(p=>`<div class="portal-rank-row ${p.rank===1?'top':''}"><span class="rank-num">${p.rank??'—'}</span><span class="avatar">${esc(initials(p.name))}</span><div class="portal-rank-name"><strong>${esc(p.name)} ${paid(p)}</strong><small>${p.complete?'Quiniela completa':p.submitted+'/'+data.games.length+' elecciones · por completar'} · máximo ${p.max}</small></div><span class="score-number">${p.correct}</span></div>`).join('')}</div>${s.settled&&s.leader?`<div class="notice" style="margin-top:1rem">La bolsa prevista se reparte entre ${esc(s.leader.names.join(', '))}: <strong>${money(s.expectedPot/s.leader.names.length)} por persona</strong>, sujeta a liquidación de aportaciones.</div>`:''}`;}
 function gamesView(){return calendarView(bundle.league,calendar,data.teams,data.games,data.testMode?[]:bundle.rounds.map(r=>r.id));}
 async function feedbackView(){const {items}=await api('/api/feedback');return heading('TE ESCUCHAMOS','Errores, comentarios y sugerencias','Reporta un problema o comparte una idea. Tu mensaje llega al buzón privado de Luis, administrador. Aquí podrás consultar su respuesta.')+`<div class="feedback-grid"><form id="feedback-form" class="form-panel"><h3>Escribe a Luis</h3><label class="form-field">Asunto<input name="title" required minlength="3" maxlength="100" placeholder="¿Qué podemos mejorar?"></label><label class="form-field">Tu comentario<textarea name="body" required minlength="5" maxlength="3000" placeholder="Describe el error, tu comentario o sugerencia. Si es un problema, indica qué estabas haciendo."></textarea></label><button class="primary-button">Enviar a Luis</button><p role="alert" class="form-error" hidden></p></form><section><h3 class="day-heading">Tus mensajes</h3>${items.length?items.map(f=>feedbackCard(f,false)).join(''):'<div class="empty-box">Tus mensajes y respuestas aparecerán aquí.</div>'}</section></div>`;}
 function feedbackCard(f,isAdmin){return `<article class="feedback-item"><small>${esc(isAdmin?f.name+' · ':'')}${esc(fmt(f.created_at,{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))} · ${{new:'Recibido',read:'Leído',resolved:'Atendido'}[f.status]||esc(f.status)}</small><h3>${esc(f.title)}</h3><p>${esc(f.body)}</p>${f.reply?`<div class="feedback-reply"><strong>LUIS RESPONDIÓ</strong><p>${esc(f.reply)}</p></div>`:''}${isAdmin?`<form class="reply-form" data-id="${f.id}"><label class="form-field">Respuesta<textarea name="reply" maxlength="3000">${esc(f.reply||'')}</textarea></label><button class="small-button" name="status" value="read">Marcar leído y responder</button><button class="small-button" name="status" value="resolved">Marcar atendido</button></form>`:''}</article>`;}
@@ -196,10 +224,10 @@ function rulesView(){return heading('LA DINÁMICA DEL GRUPO','Así jugamos','Una
 async function render(){
  nav();let content;
  if(view==='picks')content=picksView();else if(view==='board')content=boardView();else if(view==='ranking')content=rankingView();else if(view==='calendar')content=gamesView();else if(view==='standings')content=standingsView(bundle.league,conference,data.teams);else if(view==='feedback')content=await feedbackView();else if(view==='admin'&&user().role==='admin')content=await adminView();else if(view==='rules')content=rulesView();else content=accountView();
- $('#portal').classList.toggle('compact-preview',compact());$('#portal').classList.toggle('app-preview',appPreview());
+ $('#portal').classList.toggle('compact-preview',compact());$('#portal').classList.toggle('app-preview',appLayoutActive());
  const regular=()=>adminTestBar()+(data.testMode?'<div class="notice" role="status"><strong>Modo de prueba</strong> · Prueba aislada: cierre por inicio de cada partido; no participa en competencia. Tus elecciones se guardan por separado y no afectan al grupo, la clasificación ni la bolsa.</div>':'')+(['picks','board','ranking'].includes(view)?(data.treasurer?treasurerCard(data,contributionsAction(data)):contributionsAction(data))+companionActions(data):'')+content;
- $('#workspace').innerHTML=appPreview()?appLayout(content,view):(compact()?(isLayoutPreview()?previewBar(data):'')+(data.adminSandbox?'<details class="compact-sandbox-controls"><summary>Controles de prueba · datos separados</summary>'+adminTestBar()+'</details>':adminTestBar())+(data.testMode?'<div class="notice" role="status"><strong>Cuenta de prueba</strong> · Tus elecciones no participan en el grupo ni en la bolsa.</div>':'')+`<div class="compact-layout ${['picks','board','ranking'].includes(view)?'has-tools':''}"><section class="compact-primary" aria-label="${esc($('#view-label').textContent)}">${content}</section>${['picks','board','ranking'].includes(view)?compactTools(data):''}</div>`:regular());hydrateIcons();
- if(appPreview()){const title=$('#workspace .section-heading h2');if(title){const h1=document.createElement('h1');h1.innerHTML=title.innerHTML;title.replaceWith(h1);}}
+ $('#workspace').innerHTML=appLayoutActive()?appLayout(content,view,{sandbox:!!data.adminSandbox,test:data.testMode}):(compact()?(isLayoutPreview()?previewBar(data):'')+(data.adminSandbox?'<details class="compact-sandbox-controls"><summary>Controles de prueba · datos separados</summary>'+adminTestBar()+'</details>':adminTestBar())+(data.testMode?'<div class="notice" role="status"><strong>Cuenta de prueba</strong> · Tus elecciones no participan en el grupo ni en la bolsa.</div>':'')+`<div class="compact-layout ${['picks','board','ranking'].includes(view)?'has-tools':''}"><section class="compact-primary" aria-label="${esc($('#view-label').textContent)}">${content}</section>${['picks','board','ranking'].includes(view)?compactTools(data):''}</div>`:regular());hydrateIcons();
+ if(appLayoutActive()){const title=$('#workspace .section-heading h2');if(title){const h1=document.createElement('h1');h1.innerHTML=title.innerHTML;title.replaceWith(h1);}}
  $('#picks-form')?.addEventListener('submit',savePicks);
  $('#account-password')?.addEventListener('submit',e=>changePassword(e));
  $('#account-logout')?.addEventListener('click',logout);
@@ -238,7 +266,15 @@ async function switchSandbox(action){
 }
 
 document.addEventListener('click',async e=>{
- if(appPreview()&&e.target.closest('[data-app-functions]')){closeTools();openAppFunctions(data,user(),adminTestBar());return;}
+ if(e.target.closest('[data-simple-layout]')){
+  const url=new URL(location.href);
+  if(minimalLayout())url.searchParams.delete('vista');else url.searchParams.set('vista','simple');
+  history.replaceState(null,'',url);
+  closeTools();
+  try{await render();}catch(error){toast(error.message);}
+  return;
+ }
+ if(appLayoutActive()&&e.target.closest('[data-app-functions]')){closeTools();openAppFunctions(data,user(),adminTestBar()||(minimalLayout()?previewEntry(user(),false):''));return;}
  const preview=e.target.closest('[data-layout-preview]');if(preview&&user()?.role==='admin'&&user()?.id==='luis'){if(modeChanging)return;const oldUrl=location.href,url=new URL(oldUrl),opening=preview.dataset.layoutPreview==='on';if(opening)url.searchParams.set('vista','compacta');else url.searchParams.delete('vista');history.replaceState(null,'',url);if(opening&&!adminSandbox)await switchSandbox('start');else if(!opening&&adminSandbox)await switchSandbox('exit');if(adminSandbox!==opening)history.replaceState(null,'',oldUrl);await render();return;}
  if(compact()&&e.target.closest('[data-preview-tools]')){const tools=e.target.closest('.compact-tools');const open=tools.classList.toggle('is-open');e.target.closest('[data-preview-tools]').setAttribute('aria-expanded',String(open));return;}
  if(compact()&&e.target.closest('[data-preview-more]')){closeTools();openPreviewMenu(user());return;}
@@ -261,6 +297,7 @@ document.addEventListener('change',async e=>{
  const t=e.target;
  if(t.type==='radio'&&t.closest('#picks-form')){draft[t.name]=t.value;dirty=true;$('#save-picks').disabled=false;$('#save-label').textContent='Tienes cambios sin guardar';$('#pick-count').textContent=`${Object.keys(draft).length}/${data.games.length} elecciones`;$('#pick-progress').style.width=Object.keys(draft).length/data.games.length*100+'%';return;}
  if(t.id==='round-select'){if(dirty&&!confirm('Tienes elecciones sin guardar. ¿Cambiar de jornada?')){t.value=data.roundId;return;}dirty=false;round=t.value;closeTools();await load(true);return;}
+ if(t.id==='ranking-range'){rankingRange=t.value;await render();$('#ranking-range')?.focus();return;}
  if(t.id==='calendar-phase'){calendar.phase=t.value;calendar.week='all';await render();}if(t.id==='calendar-week'){calendar.week=t.value;await render();}if(t.id==='calendar-team'){calendar.team=t.value;await render();}
  if(t.dataset.payment){try{await api('/api/admin/payment',{method:'PATCH',body:JSON.stringify({round:data.roundId,user:t.dataset.payment,paid:t.value==='unknown'?null:t.value==='true'})});toast('Aportación actualizada.');await load(true);}catch(exc){toast(exc.message);}}
 });
