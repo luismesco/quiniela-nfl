@@ -37,7 +37,7 @@ def historical_scores(conn):
                    WHEN g.away_score > g.home_score THEN p.choice = g.away
                    ELSE p.choice = g.home
                END) AS correct,
-               COUNT(DISTINCT r.id) AS rounds,
+               COUNT(DISTINCT r.id) AS rounds, COUNT(*) AS resolved,
                MIN(r.week) AS first_week
           FROM picks p
           JOIN users u ON u.id = p.user_id
@@ -71,6 +71,37 @@ def historical_awards(conn):
         JOIN users u ON u.id = s.participant_id
         WHERE u.role != 'test'
         GROUP BY u.id, u.name, s.season
+    """)]
+
+
+def historical_investment(conn):
+    """Sum weekly entry fees and confirmed contributions for finished rounds."""
+    return [dict(row) for row in conn.execute("""
+        WITH finished AS (
+            SELECT r.id, r.season, r.fee, COUNT(*) AS games
+            FROM rounds r JOIN games g ON g.round_id = r.id
+            WHERE r.phase IN ('REG', 'POST')
+            GROUP BY r.id
+            HAVING COUNT(*) = SUM(g.status = 'final')
+        ), entries AS (
+            SELECT p.user_id, f.id AS round_id
+            FROM picks p JOIN games g ON g.id = p.game_id
+            JOIN finished f ON f.id = g.round_id
+            GROUP BY p.user_id, f.id
+            HAVING COUNT(*) = f.games
+            UNION
+            SELECT p.user_id, p.round_id
+            FROM participations p JOIN finished f ON f.id = p.round_id
+            WHERE p.paid = 1
+        )
+        SELECT u.id, u.name, f.season, COUNT(*) AS entries,
+               SUM(f.fee) AS invested,
+               SUM(CASE WHEN p.paid = 1 THEN f.fee ELSE 0 END) AS confirmed
+        FROM entries e
+        JOIN users u ON u.id = e.user_id AND u.role != 'test'
+        JOIN finished f ON f.id = e.round_id
+        LEFT JOIN participations p ON p.round_id = e.round_id AND p.user_id = e.user_id
+        GROUP BY u.id, u.name, f.season
     """)]
 
 
@@ -636,6 +667,7 @@ def create_app(config=None):
                            defaultRoundId=default_round['id'], roundTransition=transition, currentTreasurer=current_treasurer,
                            historicalScores=[] if sandbox else historical_scores(conn),
                            historicalAwards=[] if sandbox else historical_awards(conn),
+                           historicalInvestment=[] if sandbox else historical_investment(conn),
                            user=user_json(g.user), csrf=g.session['csrf'], unread=unread,
                            serverTime=datetime.fromtimestamp(now, timezone.utc).isoformat())
 

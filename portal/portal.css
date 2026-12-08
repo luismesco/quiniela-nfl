@@ -142,3 +142,11 @@
  .round-winner-card{padding:.6rem .65rem;gap:.4rem .55rem}
  .round-winner-card .small-button{padding:.45rem .55rem}
 }
+
+.stats-panels{display:inline-flex;max-width:100%;margin:0 0 .9rem}
+@media(max-width:400px){.stats-panels button{padding-inline:.4rem;font-size:.75rem}}
+
+@media(max-width:360px){
+ .group-stats-table[data-stats-view="dinero"] td{font:700 .80rem/1.2 Condensed,sans-serif;white-space:nowrap}
+ .group-stats-table[data-stats-view="dinero"] td strong{font:inherit}
+}
