@@ -14,7 +14,7 @@ export const portalSections=[
  {id:'account',icon:'grid',title:'Mi cuenta',short:'Mi cuenta',test:true}
 ];
 export const portalNavigation=user=>portalSections.filter(s=>s.main&&(!s.admin||user?.role==='admin')&&(user?.role!=='test'||s.test));
-export const secondarySections=user=>portalSections.filter(s=>['standings','feedback','admin','rules','account'].includes(s.id)&&(!s.admin||user?.role==='admin'));
+export const secondarySections=user=>portalSections.filter(s=>['ranking','standings','feedback','admin','rules','account'].includes(s.id)&&(!s.admin||user?.role==='admin')&&(user?.role!=='test'||s.test));
 export function journeyTools(data){
  const verdict=data.testMode?null:roundVerdict(data);
  return [

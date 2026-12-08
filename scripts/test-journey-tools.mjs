@@ -14,5 +14,5 @@ for(const u of [null,{id:'luis',role:'participant'},{id:'other',role:'admin'},{i
 assert.ok(appPreviewEnabled(owner,'?vista=app'));assert.ok(previewEnabled(owner,'?vista=compacta'));assert.ok(!appPreviewEnabled(owner,'?vista=compacta'));
 assert.ok(previewEntry(owner,false).includes('target="_blank"'));assert.ok(previewEntry(owner,false).includes('noopener'));assert.ok(previewEntry(owner,true).includes('data-sandbox="exit"'));
 assert.deepEqual(portalNavigation({role:'test'}).map(s=>s.id),['picks','calendar','standings','feedback']);assert.ok(!secondarySections({role:'participant'}).some(s=>s.id==='admin'));
-assert.equal((appNavigation('ranking',()=>'<svg/>').match(/<button/g)||[]).length,5);assert.ok(appNavigation('ranking',()=>'<svg/>').includes('aria-current="page"'));assert.ok(appLayout('<form id="existing-form"></form>','picks').includes('<form id="existing-form"></form>'));
+assert.equal((appNavigation('ranking',()=>'<svg/>').match(/<button/g)||[]).length,4);assert.ok(appNavigation('ranking',()=>'<svg/>').includes('aria-current="page"'));assert.ok(appLayout('<form id="existing-form"></form>','picks').includes('<form id="existing-form"></form>'));
 console.log('PASS: catálogo único, roles, acceso privado, navegación y formulario reutilizado');

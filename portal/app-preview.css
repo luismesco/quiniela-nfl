@@ -16,5 +16,5 @@
 
 #layout-toggle[hidden]{display:none}
 
-#portal.app-preview #mobile-nav:has([data-view="group-stats"]){grid-template-columns:repeat(5,minmax(0,1fr))}
+#portal.app-preview #mobile-nav:not(:has([data-view="group-stats"])){grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:360px){#portal.app-preview #mobile-nav button{font-size:.57rem;padding:.2rem}}
