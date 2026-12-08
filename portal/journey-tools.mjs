@@ -5,6 +5,7 @@ export const portalSections=[
  {id:'picks',icon:'ball',title:'Mi quiniela',short:'Mi quiniela',main:true,test:true},
  {id:'board',icon:'people',title:'El grupo',short:'El grupo',main:true},
  {id:'ranking',icon:'trophy',title:'Clasificación',short:'Ranking',main:true},
+ {id:'group-stats',icon:'chart',title:'Estadísticas del grupo',short:'Estadísticas',main:true},
  {id:'calendar',icon:'calendar',title:'Calendario NFL',short:'Calendario',main:true,test:true},
  {id:'standings',icon:'chart',title:'Posiciones NFL',short:'Posiciones',main:true,test:true},
  {id:'feedback',icon:'info',title:'Ayuda y comentarios',short:'Comentarios',main:true,test:true},

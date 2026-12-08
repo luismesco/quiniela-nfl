@@ -7,7 +7,7 @@ export function previewEntry(user,active){
  return active?'<button type="button" class="preview-launch" data-sandbox="exit">Salir de maqueta ↗</button>':'<a class="preview-launch" id="preview-launch" href="/?vista=app" target="_blank" rel="noopener noreferrer">Probar nueva vista ↗</a>';
 }
 export function appNavigation(view,icon,user){
- return [...portalSections.filter(s=>['picks','board','calendar'].includes(s.id)&&(user?.role!=='test'||s.test)).map(s=>[s.id,s.icon,s.short]),['functions','grid','Funciones']].map(([v,i,label])=>`<button type="button" ${v==='functions'?'data-app-functions aria-haspopup="dialog"':`data-view="${v}"`} class="${v===view||v==='board'&&view==='ranking'?'active':''}" ${v===view||v==='board'&&view==='ranking'?'aria-current="page"':''}>${icon(i==='more'?'grid':i)}<span>${label}</span></button>`).join('');
+ return [...portalSections.filter(s=>['picks','board','calendar','group-stats'].includes(s.id)&&(user?.role!=='test'||s.test)).map(s=>[s.id,s.icon,s.short]),['functions','grid','Funciones']].map(([v,i,label])=>`<button type="button" ${v==='functions'?'data-app-functions aria-haspopup="dialog"':`data-view="${v}"`} class="${v===view||v==='board'&&view==='ranking'?'active':''}" ${v===view||v==='board'&&view==='ranking'?'aria-current="page"':''}>${icon(i==='more'?'grid':i)}<span>${label}</span></button>`).join('');
 }
 export function appLayout(content,view,{sandbox=true,test=false}={}){
  const tabs=['board','ranking'].includes(view)?`<nav class="app-group-tabs" aria-label="Vistas del grupo"><button type="button" data-view="board" aria-current="${view==='board'?'page':'false'}">Elecciones</button><button type="button" data-view="ranking" aria-current="${view==='ranking'?'page':'false'}">Clasificación</button></nav>`:'';

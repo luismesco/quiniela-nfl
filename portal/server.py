@@ -50,6 +50,30 @@ def historical_scores(conn):
     """)]
 
 
+def historical_awards(conn):
+    """Read the latest official result of each round and divide its recorded pot."""
+    return [dict(row) for row in conn.execute("""
+        WITH latest AS (
+            SELECT id, settled, ROW_NUMBER() OVER (
+                PARTITION BY season, week ORDER BY observed_at DESC, id DESC
+            ) AS recency
+            FROM observations
+        ), shares AS (
+            SELECT w.season, w.participant_id, w.pot,
+                   COUNT(*) OVER (PARTITION BY w.observation_id) AS winners
+            FROM round_winners w
+            JOIN latest l ON l.id = w.observation_id AND l.recency = 1 AND l.settled = 1
+        )
+        SELECT u.id, u.name, s.season, COUNT(*) AS wins,
+               SUM(s.winners = 1) AS solo_wins,
+               SUM(s.pot / s.winners) AS prize
+        FROM shares s
+        JOIN users u ON u.id = s.participant_id
+        WHERE u.role != 'test'
+        GROUP BY u.id, u.name, s.season
+    """)]
+
+
 def utcnow():
     return datetime.now(timezone.utc)
 
@@ -540,6 +564,7 @@ def create_app(config=None):
                 history['events'] = []
             return jsonify(data=data, rounds=rounds, league=cache_get(conn,'league'), history=history,
                            historicalScores=[] if sandbox else historical_scores(conn),
+                           historicalAwards=[] if sandbox else historical_awards(conn),
                            user=user_json(g.user), csrf=g.session['csrf'], unread=unread, serverTime=stamp())
 
     @app.put('/api/picks')
