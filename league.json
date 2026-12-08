@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-08T01:19:10.557Z",
-  "calendarUpdatedAt": "2026-12-08T01:16:55.077Z",
-  "standingsUpdatedAt": "2026-12-08T01:16:55.077Z",
+  "fetchedAt": "2026-12-08T01:19:35.296Z",
+  "calendarUpdatedAt": "2026-12-08T01:19:35.296Z",
+  "standingsUpdatedAt": "2026-12-08T01:19:35.296Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2900,7 +2900,7 @@
       "venue": "Lumen Field",
       "neutral": false,
       "status": "live",
-      "awayScore": 6,
+      "awayScore": 7,
       "homeScore": 0
     },
     {
