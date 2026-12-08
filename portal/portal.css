@@ -131,7 +131,13 @@
 .round-winner-card strong{font:700 1.25rem/1.25 Condensed,sans-serif}
 .round-winner-card span{font-size:.75rem;color:var(--muted)}
 .round-winner-card .small-button{min-height:2.75rem;font-size:.77rem}
-#round-winner-banner:not([hidden]){padding-top:.65rem}
+.round-announcements{display:grid;gap:.55rem;margin:.65rem 0 1rem}
+.round-announcements:not(:has(>div:not([hidden]))){display:none}
+.round-announcements .round-winner-card{height:100%;margin:0}
+.round-treasurer-card>img{flex:0 0 1.5rem;width:1.5rem;height:1.75rem}
+@media(min-width:880px){
+ .round-announcements:has(#round-winner-banner:not([hidden])):has(#round-treasurer-banner:not([hidden])){grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media(max-width:400px){
  .round-winner-card{padding:.6rem .65rem;gap:.4rem .55rem}
  .round-winner-card .small-button{padding:.45rem .55rem}

@@ -11,7 +11,7 @@ from urllib.parse import quote
 from flask import abort, g, jsonify, request, send_file
 
 
-def register_treasurer(app, db, selected_round, cache_get, audit, admin, cache_set):
+def register_treasurer(app, db, selected_round, capture_window, cache_get, audit, admin, cache_set):
     from portal.treasurer_video import render_video, DURATION, VIDEO_STYLE
 
     root = Path(app.config['DATA_DIR']) / 'treasurer'
@@ -241,7 +241,7 @@ def register_treasurer(app, db, selected_round, cache_get, audit, admin, cache_s
             if result['status'] == 'pending':
                 if rid != selected_round(conn)['id']:
                     abort(409, 'Sólo se puede iniciar el sorteo de la jornada vigente.')
-                if cache_get(conn, 'round_deadline:' + rid) is None:
+                if not capture_window(conn, rid)['deadline']:
                     abort(409, 'La jornada todavía no está habilitada.')
                 candidates = result['candidates']
                 index = secrets.randbelow(len(candidates))

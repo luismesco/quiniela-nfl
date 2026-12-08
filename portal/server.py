@@ -571,7 +571,7 @@ def create_app(config=None):
         ingest_history(conn, {'schema':1,'events':[event]})
 
     from portal.treasurer import register_treasurer
-    treasurer_state = register_treasurer(app, db, selected_round, cache_get, audit, admin, cache_set)
+    treasurer_state = register_treasurer(app, db, selected_round, capture_window, cache_get, audit, admin, cache_set)
     from portal.contributions import register_contributions
     contribution_access, update_contribution = register_contributions(app, db, selected_round, cache_get, audit)
     from portal.admin_sandbox import register_admin_sandbox
@@ -602,8 +602,10 @@ def create_app(config=None):
             requested = request.args.get('round')
             default_round = selected_round(conn)
             data = state(conn, requested or default_round['id'], sandbox)
+            current_treasurer = None
             if not sandbox:
                 data['treasurer'] = treasurer_state(conn, data['roundId'])
+                current_treasurer = data['treasurer'] if data['roundId'] == default_round['id'] else treasurer_state(conn, default_round['id'])
                 data['contributionAccess'] = contribution_access(conn, data['roundId'])
             data['adminSandbox'] = g.admin_sandbox
             extension = capture_extension(conn, data['roundId'], g.user['id']) if not sandbox and not g.admin_sandbox else None
@@ -631,7 +633,7 @@ def create_app(config=None):
             now = app.config['NOW']()
             transition = None if sandbox or g.admin_sandbox else round_transition(conn, rounds, default_round['id'], now)
             return jsonify(data=data, rounds=rounds, league=cache_get(conn,'league'), history=history,
-                           defaultRoundId=default_round['id'], roundTransition=transition,
+                           defaultRoundId=default_round['id'], roundTransition=transition, currentTreasurer=current_treasurer,
                            historicalScores=[] if sandbox else historical_scores(conn),
                            historicalAwards=[] if sandbox else historical_awards(conn),
                            user=user_json(g.user), csrf=g.session['csrf'], unread=unread,

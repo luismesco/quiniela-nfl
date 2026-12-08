@@ -90,6 +90,7 @@ function header(){
  $('#round-select').innerHTML=automatic+bundle.rounds.map(r=>`<option value="${esc(r.id)}">${esc(roundTitle(r))}</option>`).join('');
  $('#round-select').value=round||'';
  renderRoundWinner();
+ renderRoundTreasurer();
  $('#greeting').textContent=`HOLA, ${user().name.toUpperCase()}. ESTA ES TU JORNADA.`;
  $('#page-title').innerHTML=`${data.phase==='POST'?'Playoffs':'Semana'} <span>${String(data.week).padStart(2,'0')}.</span>`;
  $('#hero-text').textContent=s.settled?'Así terminó la carrera por la bolsa.':own.complete?(data.captureClosed?'Tu quiniela está completa. El plazo de cambios ya cerró.':'Tu quiniela está completa. Puedes ajustarla antes del cierre de la jornada.'):'Una semana de fútbol. Tus elecciones, en un solo lugar.';
@@ -114,6 +115,18 @@ function renderRoundWinner(){
  banner.hidden=!showing;
  const mark=showing?JSON.stringify(result):'';
  if(banner.dataset.result!==mark){banner.dataset.result=mark;banner.innerHTML=showing?roundWinnerCard(result):'';}
+}
+function renderRoundTreasurer(){
+ const banner=$('#round-treasurer-banner'),draw=bundle?.currentTreasurer;
+ banner.hidden=!draw;
+ const mark=draw?JSON.stringify([draw.roundId,draw.week,draw.winner?.name,draw.status,draw.videoUrl]):'';
+ if(banner.dataset.draw===mark)return;
+ banner.dataset.draw=mark;
+ if(!draw){banner.innerHTML='';return;}
+ const name=draw.winner?.name||(draw.status==='unavailable'?'Sorteo aún no disponible':'Sorteo pendiente');
+ const detail=draw.winner?(draw.status==='rendering'?'Video en preparación':'Asignado por tómbola'):'';
+ const action=draw.videoUrl?'Ver video':'Ver tómbola';
+ banner.innerHTML=`<section class="round-winner-card round-treasurer-card" aria-label="Tesorero de la jornada vigente"><img src="/assets/mascotas/ajolote-tesorero.png" width="28" height="32" alt=""><div><span>Tesorero · Semana ${esc(draw.week)}</span><strong>${esc(name)}</strong>${detail?`<span>${esc(detail)}</span>`:''}</div><button type="button" class="small-button" data-treasurer="${esc(draw.roundId)}" aria-haspopup="dialog">${action}</button></section>`;
 }
 function scheduleRoundTransition(){
  clearTimeout(transitionTimer);
@@ -361,7 +374,16 @@ document.addEventListener('click',async e=>{
  const stats=e.target.closest('[data-team-stats],[data-team-stats-away]');if(stats){closeTools();openTeamStats({league:bundle.league,teams:data.teams,season:data.season,away:stats.dataset.teamStatsAway,home:stats.dataset.teamStatsHome,sandbox:data.adminSandbox,toast});return;}
  const contributions=e.target.closest('[data-contributions]');if(contributions){closeTools();await openContributions({api,roundId:data.roundId,toast,onUpdate:updated=>{for(const p of updated.participants){const target=data.participants.find(x=>x.id===p.id);if(target)target.paid=p.paid;}header();render();}});return;}
 
- const treasury=e.target.closest('[data-treasurer]');if(treasury){closeTools();await openTreasurer({api,roundId:data.roundId,isAdmin:user().role==='admin',toast,onUpdate:d=>{data.treasurer=d;render();}});return;}
+ const treasury=e.target.closest('[data-treasurer]');
+ if(treasury){
+  const roundId=treasury.dataset.treasurer||data.roundId;
+  closeTools();
+  await openTreasurer({api,roundId,isAdmin:user().role==='admin',toast,onUpdate:draw=>{
+   if(bundle.defaultRoundId===roundId){bundle.currentTreasurer=draw;renderRoundTreasurer();}
+   if(data.roundId===roundId){data.treasurer=draw;render();}
+  }});
+  return;
+ }
  const companion=e.target.closest('[data-companion]');if(companion){closeTools();await openCompanion(companion.dataset.companion,{api,userId:user().id,roundId:data.roundId,dirty,toast});return;}
  const layout=e.target.closest('[data-board-layout]');if(layout&&view==='board'&&!data.testMode){boardLayout=layout.dataset.boardLayout==='matrix'?'matrix':'cards';await render();document.querySelector(`[data-board-layout="${boardLayout}"]`)?.focus();return;}
  const winnerLink=e.target.closest('[data-result-round]');if(winnerLink){await changeRound(winnerLink.dataset.resultRound,true);return;}
