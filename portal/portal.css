@@ -40,8 +40,9 @@
 
 .ranking-filter{display:flex;align-items:center;gap:.65rem;margin:0 0 1rem;color:var(--muted);font-size:.85rem}
 .ranking-filter select{min-height:2.75rem;max-width:100%;border:1px solid var(--line);border-radius:.55rem;background:white;color:var(--ink);padding:.45rem .7rem;font:inherit}
+.historical-table{overflow-x:auto}
 .historical-table table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.historical-table th,.historical-table td{padding:.8rem .55rem;border-bottom:1px solid var(--line);text-align:left;overflow-wrap:anywhere}
+.historical-table th,.historical-table td{padding:.8rem .55rem;border-bottom:1px solid var(--line);text-align:left;overflow-wrap:normal;word-break:normal;hyphens:none}
 .historical-table thead th{color:var(--muted);font-size:.78rem}
 .historical-table th:nth-child(n+3),.historical-table td:nth-child(n+3){text-align:right}
 .historical-table td strong{color:var(--green);font-size:1.2rem}
@@ -54,16 +55,21 @@
 .group-stats-leaders>div{display:grid;gap:.4rem;align-content:start;padding:.8rem;border-top:2px solid var(--green);background:#fff}
 .group-stats-leaders span{color:var(--muted);font-size:.75rem}
 .group-stats-leaders b{font-size:1.3rem;color:var(--green)}
-.group-stats-table{overflow:auto}
 .group-stats-table th,.group-stats-table td{padding:.7rem .45rem}
 .group-stats-table th:nth-child(n+2),.group-stats-table td{text-align:right}
-.group-stats-table td:last-child,.group-stats-table th:last-child{white-space:nowrap}
+.group-stats-table td:last-child{white-space:nowrap}
 @media(max-width:500px){
  .group-stats-leaders{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem}
  .group-stats-leaders>div{padding:.65rem}
- .group-stats-table thead th{font-size:.66rem}
  .group-stats-table td strong{font-size:.85rem}
- .group-stats-table th,.group-stats-table td{padding:.55rem .25rem;font-size:.75rem}
+ .group-stats-table th,.group-stats-table td{padding:.55rem .22rem;font-size:.75rem}
+ .group-stats-table thead th{font-size:.7rem}
+}
+
+@media(max-width:360px){
+ .group-stats-table th,.group-stats-table td{padding-inline:.15rem}
+ .group-stats-table thead th{font:700 .78rem/1.2 Condensed,sans-serif}
+ .group-stats-table td:last-child strong{font:700 .9rem/1.2 Condensed,sans-serif}
 }
 
 .floating-functions{
