@@ -28,9 +28,29 @@ AUTHOR = 'Luis Montañez Escobar'
 TERMINAL = ('final', 'canceled')
 
 
-def historical_scores(conn):
+def picks_reveal_at(window, viewer_deadline=None):
+    """Group visibility never grants access while that viewer can still edit."""
+    regular = epoch(window.get('deadline'))
+    if regular is None:
+        return None
+    opens = epoch(window.get('opensAt'))
+    if opens is not None:
+        cdmx = ZoneInfo('America/Mexico_City')
+        tuesday = datetime.fromtimestamp(opens, cdmx)
+        thursday = (tuesday + timedelta(days=2)).replace(hour=19, minute=30, second=0, microsecond=0)
+        regular = max(regular, thursday.timestamp())
+    return max(regular, epoch(viewer_deadline) or regular)
+
+
+def group_pick_status(person, total):
+    count = len(person['choices'])
+    return 'registered' if total and count == total else 'partial' if count else 'pending'
+
+
+def historical_scores(conn, hidden_rounds=()):
     """Count each saved pick once against a confirmed result."""
-    return [dict(row) for row in conn.execute("""
+    filter_sql = ('AND r.id NOT IN (' + ','.join('?' for _ in hidden_rounds) + ')') if hidden_rounds else ''
+    return [dict(row) for row in conn.execute(f"""
         SELECT u.id, u.name, r.season,
                SUM(CASE
                    WHEN g.away_score = g.home_score THEN p.choice = 'TIE'
@@ -46,8 +66,9 @@ def historical_scores(conn):
          WHERE u.role != 'test' AND r.phase IN ('REG', 'POST')
            AND g.status = 'final'
            AND g.away_score IS NOT NULL AND g.home_score IS NOT NULL
+           {filter_sql}
          GROUP BY u.id, u.name, r.season
-    """)]
+    """, tuple(hidden_rounds))]
 
 
 def historical_awards(conn):
@@ -640,6 +661,14 @@ def create_app(config=None):
                 data['contributionAccess'] = contribution_access(conn, data['roundId'])
             data['adminSandbox'] = g.admin_sandbox
             extension = capture_extension(conn, data['roundId'], g.user['id']) if not sandbox and not g.admin_sandbox else None
+            now = app.config['NOW']()
+            if not sandbox and not g.admin_sandbox:
+                reveal_at = picks_reveal_at(capture_window(conn, data['roundId']), extension['deadline'] if extension else None)
+                picks_hidden = reveal_at is None or now < reveal_at
+            else:
+                reveal_at, picks_hidden = None, False
+            data['picksHidden'] = picks_hidden
+            data['picksRevealAt'] = datetime.fromtimestamp(reveal_at, timezone.utc).isoformat() if reveal_at is not None else None
             if extension:
                 data['regularDeadline'] = data['deadline']
                 data['deadline'] = extension['deadline']
@@ -659,13 +688,31 @@ def create_app(config=None):
             rounds = [dict(r) for r in conn.execute("SELECT r.*, (SELECT min(start) FROM games g WHERE g.round_id=r.id) firstGame FROM rounds r WHERE phase IN ('REG','POST') ORDER BY season,CASE phase WHEN 'REG' THEN 0 ELSE 1 END,week")]
             unread = conn.execute("SELECT count(*) FROM feedback WHERE status='new'").fetchone()[0] if g.user['role']=='admin' else 0
             history = {'schema':1,'author':AUTHOR,'events':[json.loads(r[0]) for r in conn.execute('SELECT payload FROM observations WHERE season=? AND week=? ORDER BY observed_at DESC LIMIT 10', (data['season'],data['week'] if data['phase']=='REG' else data['week']+100))][::-1]}
-            if sandbox:
+            if sandbox or picks_hidden:
                 history['events'] = []
-            now = app.config['NOW']()
+            hidden_rounds = []
+            if not sandbox and not g.admin_sandbox:
+                # Do not let live accuracy totals disclose another player's choices.
+                for row in conn.execute("SELECT DISTINCT round_id FROM games WHERE status='final'"):
+                    rid = row['round_id']
+                    if rid == data['roundId']:
+                        if picks_hidden:
+                            hidden_rounds.append(rid)
+                        continue
+                    bonus = capture_extension(conn, rid, g.user['id'])
+                    reveal = picks_reveal_at(capture_window(conn, rid), bonus['deadline'] if bonus else None)
+                    if reveal is None or now < reveal:
+                        hidden_rounds.append(rid)
+            if picks_hidden:
+                # Strip at the API boundary; internal settlement/backup still has the originals.
+                for person in data['participants']:
+                    person['submissionStatus'] = group_pick_status(person, len(data['games']))
+                    if person['id'] != g.user['id']:
+                        person['choices'] = {}
             transition = None if sandbox or g.admin_sandbox else round_transition(conn, rounds, default_round['id'], now)
             return jsonify(data=data, rounds=rounds, league=cache_get(conn,'league'), history=history,
                            defaultRoundId=default_round['id'], roundTransition=transition, currentTreasurer=current_treasurer,
-                           historicalScores=[] if sandbox else historical_scores(conn),
+                           historicalScores=[] if sandbox else historical_scores(conn, hidden_rounds),
                            historicalAwards=[] if sandbox else historical_awards(conn),
                            historicalInvestment=[] if sandbox else historical_investment(conn),
                            user=user_json(g.user), csrf=g.session['csrf'], unread=unread,

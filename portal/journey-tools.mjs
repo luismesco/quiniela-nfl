@@ -16,12 +16,13 @@ export const portalSections=[
 export const portalNavigation=user=>portalSections.filter(s=>s.main&&(!s.admin||user?.role==='admin')&&(user?.role!=='test'||s.test));
 export const secondarySections=user=>portalSections.filter(s=>['ranking','standings','feedback','admin','rules','account'].includes(s.id)&&(!s.admin||user?.role==='admin')&&(user?.role!=='test'||s.test));
 export function journeyTools(data){
- const verdict=data.testMode?null:roundVerdict(data);
+ const groupVisible=!data.testMode&&!data.picksHidden;
+ const verdict=groupVisible?roundVerdict(data):null;
  return [
   {id:'treasurer',title:'Tesorero',detail:data.treasurer?.winner?.name||'Tómbola y responsable de la jornada',attribute:'data-treasurer',mascot:'ajolote-tesorero',show:!data.testMode&&!!data.treasurer},
-  {id:'outlook',title:'La bolsa',detail:verdict?.status==='final'?'Consultar ganadores':`${verdict?.finished||0}/${verdict?.total||0} partidos finalizados`,attribute:'data-companion="outlook"',mascot:'ajolote-adivino',show:!data.testMode},
-  {id:'investigate',title:'Mis posibilidades',detail:'Simular los resultados que necesitas',attribute:'data-companion="investigate"',mascot:'ajolote-investigador',show:!data.testMode},
-  {id:'coincidences',title:'Coincidencias',detail:'Comparar elecciones y triunfos compartidos',attribute:'data-companion="coincidences"',mascot:'ajolote-coincidencias-v2',show:!data.testMode},
+  {id:'outlook',title:'La bolsa',detail:verdict?.status==='final'?'Consultar ganadores':`${verdict?.finished||0}/${verdict?.total||0} partidos finalizados`,attribute:'data-companion="outlook"',mascot:'ajolote-adivino',show:groupVisible},
+  {id:'investigate',title:'Mis posibilidades',detail:'Simular los resultados que necesitas',attribute:'data-companion="investigate"',mascot:'ajolote-investigador',show:groupVisible},
+  {id:'coincidences',title:'Coincidencias',detail:'Comparar elecciones y triunfos compartidos',attribute:'data-companion="coincidences"',mascot:'ajolote-coincidencias-v2',show:groupVisible},
   {id:'share',title:'Compartir',detail:'Descargar tu selección en imagen o PDF',attribute:'data-companion="share"',mascot:'ajolote-fotografo',show:true},
   {id:'contributions',title:'Aportaciones',detail:'Consultar el control y descargar Excel',attribute:'data-contributions',mascot:'ajolote-tesorero',show:!!data.contributionAccess?.canView},
   {id:'teams',title:'Los equipos',detail:'Estadísticas y comparación NFL',attribute:'data-team-stats',mascot:'ajolote-estadisticas',show:true}

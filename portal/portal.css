@@ -150,3 +150,14 @@
  .group-stats-table[data-stats-view="dinero"] td{font:700 .80rem/1.2 Condensed,sans-serif;white-space:nowrap}
  .group-stats-table[data-stats-view="dinero"] td strong{font:inherit}
 }
+
+/* Before revelation, show registration status without exposing picks. */
+.group-pick-seal p{margin:.35rem 0 0}
+.group-pick-count{margin:1rem 0 .6rem;font-weight:700}
+.group-pick-progress{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.55rem}
+.group-pick-progress li{display:flex;align-items:center;justify-content:space-between;gap:.65rem;padding:.75rem;border:1px solid #dbe1e9;border-radius:.65rem;background:#f8fafc;color:#172a3a;min-width:0}
+.group-pick-progress strong{overflow-wrap:anywhere}
+.group-pick-state{border-radius:1rem;padding:.23rem .65rem;font-size:.85rem;font-weight:700;white-space:nowrap}
+.group-pick-state-registered{background:#dcfce7;color:#14532d}
+.group-pick-state-partial{background:#fff3cb;color:#704308}
+.group-pick-state-pending{background:#e8edf3;color:#354052}
