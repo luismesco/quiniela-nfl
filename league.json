@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-11T04:20:31.664Z",
-  "calendarUpdatedAt": "2026-12-11T04:20:31.664Z",
-  "standingsUpdatedAt": "2026-12-11T04:20:31.664Z",
+  "fetchedAt": "2026-12-11T04:25:45.922Z",
+  "calendarUpdatedAt": "2026-12-11T04:25:45.922Z",
+  "standingsUpdatedAt": "2026-12-11T04:25:45.922Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4919,14 +4919,14 @@
         },
         {
           "team": "NE",
-          "sourceOrder": 9,
+          "sourceOrder": 10,
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pct": 0.5833333,
-          "differential": 6,
-          "pointsFor": 282,
-          "pointsAgainst": 276
+          "pct": 0.53846157,
+          "differential": 5,
+          "pointsFor": 291,
+          "pointsAgainst": 286
         },
         {
           "team": "NYJ",
@@ -4969,7 +4969,7 @@
         },
         {
           "team": "CLE",
-          "sourceOrder": 10,
+          "sourceOrder": 9,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -5157,8 +5157,19 @@
           "pointsAgainst": 241
         },
         {
-          "team": "DET",
+          "team": "MIN",
           "sourceOrder": 3,
+          "wins": 10,
+          "losses": 3,
+          "ties": 0,
+          "pct": 0.7692308,
+          "differential": 53,
+          "pointsFor": 254,
+          "pointsAgainst": 201
+        },
+        {
+          "team": "DET",
+          "sourceOrder": 4,
           "wins": 9,
           "losses": 3,
           "ties": 0,
@@ -5166,17 +5177,6 @@
           "differential": 72,
           "pointsFor": 343,
           "pointsAgainst": 271
-        },
-        {
-          "team": "MIN",
-          "sourceOrder": 4,
-          "wins": 9,
-          "losses": 3,
-          "ties": 0,
-          "pct": 0.75,
-          "differential": 52,
-          "pointsFor": 244,
-          "pointsAgainst": 192
         },
         {
           "team": "GB",
