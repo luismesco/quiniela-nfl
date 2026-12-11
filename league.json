@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-10T01:31:19.211Z",
-  "calendarUpdatedAt": "2026-12-10T01:31:19.211Z",
-  "standingsUpdatedAt": "2026-12-10T01:31:19.211Z",
+  "fetchedAt": "2026-12-11T03:04:30.873Z",
+  "calendarUpdatedAt": "2026-12-11T03:04:30.873Z",
+  "standingsUpdatedAt": "2026-12-11T03:04:30.873Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -2914,9 +2914,9 @@
       "timeTbd": false,
       "venue": "Gillette Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 3
     },
     {
       "id": "2026_14_TB_BAL",
