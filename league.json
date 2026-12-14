@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-13T02:57:19.482Z",
+  "fetchedAt": "2026-12-14T01:17:14.633Z",
   "calendarUpdatedAt": "2026-12-13T02:57:19.482Z",
   "standingsUpdatedAt": "2026-12-13T02:57:19.482Z",
   "standingsSource": "ESPN",
@@ -2929,9 +2929,9 @@
       "timeTbd": false,
       "venue": "M&T Bank Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 33,
+      "homeScore": 32
     },
     {
       "id": "2026_14_NO_CAR",
@@ -2944,9 +2944,9 @@
       "timeTbd": false,
       "venue": "Bank of America Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 35,
+      "homeScore": 52
     },
     {
       "id": "2026_14_KC_CIN",
@@ -2959,9 +2959,9 @@
       "timeTbd": false,
       "venue": "Paycor Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 20,
+      "homeScore": 30
     },
     {
       "id": "2026_14_ATL_CLE",
@@ -2974,9 +2974,9 @@
       "timeTbd": false,
       "venue": "Huntington Bank Field",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 13,
+      "homeScore": 27
     },
     {
       "id": "2026_14_TEN_DET",
@@ -2989,9 +2989,9 @@
       "timeTbd": false,
       "venue": "Ford Field",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 24,
+      "homeScore": 31
     },
     {
       "id": "2026_14_CHI_MIA",
@@ -3004,9 +3004,9 @@
       "timeTbd": false,
       "venue": "Hard Rock Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 29,
+      "homeScore": 23
     },
     {
       "id": "2026_14_DEN_NYJ",
@@ -3019,9 +3019,9 @@
       "timeTbd": false,
       "venue": "MetLife Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 24,
+      "homeScore": 22
     },
     {
       "id": "2026_14_IND_PHI",
@@ -3034,9 +3034,9 @@
       "timeTbd": false,
       "venue": "Lincoln Financial Field",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 27,
+      "homeScore": 0
     },
     {
       "id": "2026_14_HOU_WAS",
@@ -3049,9 +3049,9 @@
       "timeTbd": false,
       "venue": "Northwest Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 19,
+      "homeScore": 22
     },
     {
       "id": "2026_14_LAC_LV",
@@ -3064,9 +3064,9 @@
       "timeTbd": false,
       "venue": "Allegiant Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 41,
+      "homeScore": 18
     },
     {
       "id": "2026_14_NYG_SEA",
@@ -3079,9 +3079,9 @@
       "timeTbd": false,
       "venue": "Lumen Field",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 10,
+      "homeScore": 38
     },
     {
       "id": "2026_14_LA_SF",
@@ -3094,9 +3094,9 @@
       "timeTbd": false,
       "venue": "Levi's Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 12,
+      "homeScore": 27
     },
     {
       "id": "2026_14_BUF_GB",
