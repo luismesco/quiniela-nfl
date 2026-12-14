@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-14T01:39:44.910Z",
-  "calendarUpdatedAt": "2026-12-14T01:37:28.532Z",
-  "standingsUpdatedAt": "2026-12-14T01:37:28.532Z",
+  "fetchedAt": "2026-12-14T01:40:09.535Z",
+  "calendarUpdatedAt": "2026-12-14T01:40:09.535Z",
+  "standingsUpdatedAt": "2026-12-14T01:40:09.535Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3110,7 +3110,7 @@
       "venue": "Lambeau Field",
       "neutral": false,
       "status": "live",
-      "awayScore": 6,
+      "awayScore": 7,
       "homeScore": 3
     },
     {
