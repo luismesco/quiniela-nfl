@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-14T03:22:07.445Z",
+  "fetchedAt": "2026-12-14T03:23:16.719Z",
   "calendarUpdatedAt": "2026-12-14T03:22:07.445Z",
   "standingsUpdatedAt": "2026-12-14T03:22:07.445Z",
   "standingsSource": "ESPN",
@@ -3111,7 +3111,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 13,
-      "homeScore": 23
+      "homeScore": 29
     },
     {
       "id": "2026_14_PIT_JAX",
