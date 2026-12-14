@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-14T01:22:58.388Z",
+  "fetchedAt": "2026-12-14T01:23:14.711Z",
   "calendarUpdatedAt": "2026-12-14T01:22:58.388Z",
   "standingsUpdatedAt": "2026-12-14T01:22:58.388Z",
   "standingsSource": "ESPN",
@@ -3109,9 +3109,9 @@
       "timeTbd": false,
       "venue": "Lambeau Field",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_14_PIT_JAX",
