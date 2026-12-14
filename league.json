@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-14T01:17:14.633Z",
-  "calendarUpdatedAt": "2026-12-13T02:57:19.482Z",
-  "standingsUpdatedAt": "2026-12-13T02:57:19.482Z",
+  "fetchedAt": "2026-12-14T01:17:28.359Z",
+  "calendarUpdatedAt": "2026-12-14T01:17:28.359Z",
+  "standingsUpdatedAt": "2026-12-14T01:17:28.359Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4899,12 +4899,12 @@
           "team": "MIA",
           "sourceOrder": 2,
           "wins": 1,
-          "losses": 11,
+          "losses": 12,
           "ties": 0,
-          "pct": 0.083333336,
-          "differential": -135,
-          "pointsFor": 179,
-          "pointsAgainst": 314
+          "pct": 0.07692308,
+          "differential": -141,
+          "pointsFor": 202,
+          "pointsAgainst": 343
         },
         {
           "team": "BUF",
@@ -4932,12 +4932,12 @@
           "team": "NYJ",
           "sourceOrder": 13,
           "wins": 4,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pct": 0.33333334,
-          "differential": -46,
-          "pointsFor": 244,
-          "pointsAgainst": 290
+          "pct": 0.30769232,
+          "differential": -48,
+          "pointsFor": 266,
+          "pointsAgainst": 314
         }
       ]
     },
@@ -4946,8 +4946,19 @@
       "division": "Norte",
       "teams": [
         {
+          "team": "CIN",
+          "sourceOrder": 5,
+          "wins": 9,
+          "losses": 4,
+          "ties": 0,
+          "pct": 0.6923077,
+          "differential": 86,
+          "pointsFor": 357,
+          "pointsAgainst": 271
+        },
+        {
           "team": "PIT",
-          "sourceOrder": 7,
+          "sourceOrder": 8,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -4957,37 +4968,26 @@
           "pointsAgainst": 216
         },
         {
-          "team": "CIN",
-          "sourceOrder": 8,
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "pct": 0.6666667,
-          "differential": 76,
-          "pointsFor": 327,
-          "pointsAgainst": 251
-        },
-        {
           "team": "CLE",
           "sourceOrder": 9,
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "pct": 0.5833333,
-          "differential": -18,
-          "pointsFor": 228,
-          "pointsAgainst": 246
+          "pct": 0.61538464,
+          "differential": -4,
+          "pointsFor": 255,
+          "pointsAgainst": 259
         },
         {
           "team": "BAL",
           "sourceOrder": 14,
           "wins": 4,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pct": 0.33333334,
-          "differential": -55,
-          "pointsFor": 265,
-          "pointsAgainst": 320
+          "pct": 0.30769232,
+          "differential": -56,
+          "pointsFor": 297,
+          "pointsAgainst": 353
         }
       ]
     },
@@ -4997,18 +4997,18 @@
       "teams": [
         {
           "team": "TEN",
-          "sourceOrder": 0,
+          "sourceOrder": 1,
           "wins": 2,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "pct": 0.16666667,
-          "differential": -103,
-          "pointsFor": 244,
-          "pointsAgainst": 347
+          "pct": 0.15384616,
+          "differential": -110,
+          "pointsFor": 268,
+          "pointsAgainst": 378
         },
         {
           "team": "JAX",
-          "sourceOrder": 6,
+          "sourceOrder": 7,
           "wins": 8,
           "losses": 4,
           "ties": 0,
@@ -5021,22 +5021,22 @@
           "team": "HOU",
           "sourceOrder": 11,
           "wins": 5,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pct": 0.41666666,
-          "differential": 37,
-          "pointsFor": 295,
-          "pointsAgainst": 258
+          "pct": 0.3846154,
+          "differential": 34,
+          "pointsFor": 314,
+          "pointsAgainst": 280
         },
         {
           "team": "IND",
           "sourceOrder": 15,
-          "wins": 3,
+          "wins": 4,
           "losses": 9,
           "ties": 0,
-          "pct": 0.25,
-          "differential": -90,
-          "pointsFor": 241,
+          "pct": 0.30769232,
+          "differential": -63,
+          "pointsFor": 268,
           "pointsAgainst": 331
         }
       ]
@@ -5047,47 +5047,47 @@
       "teams": [
         {
           "team": "LAC",
-          "sourceOrder": 1,
-          "wins": 1,
+          "sourceOrder": 0,
+          "wins": 2,
           "losses": 11,
           "ties": 0,
-          "pct": 0.083333336,
-          "differential": -131,
-          "pointsFor": 190,
-          "pointsAgainst": 321
+          "pct": 0.15384616,
+          "differential": -108,
+          "pointsFor": 231,
+          "pointsAgainst": 339
         },
         {
           "team": "DEN",
           "sourceOrder": 4,
-          "wins": 9,
+          "wins": 10,
           "losses": 3,
           "ties": 0,
-          "pct": 0.75,
-          "differential": 35,
-          "pointsFor": 282,
-          "pointsAgainst": 247
+          "pct": 0.7692308,
+          "differential": 37,
+          "pointsFor": 306,
+          "pointsAgainst": 269
         },
         {
           "team": "KC",
-          "sourceOrder": 5,
+          "sourceOrder": 6,
           "wins": 9,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "pct": 0.75,
-          "differential": 112,
-          "pointsFor": 298,
-          "pointsAgainst": 186
+          "pct": 0.6923077,
+          "differential": 102,
+          "pointsFor": 318,
+          "pointsAgainst": 216
         },
         {
           "team": "LV",
           "sourceOrder": 12,
           "wins": 5,
-          "losses": 7,
+          "losses": 8,
           "ties": 0,
-          "pct": 0.41666666,
-          "differential": -49,
-          "pointsFor": 291,
-          "pointsAgainst": 340
+          "pct": 0.3846154,
+          "differential": -72,
+          "pointsFor": 309,
+          "pointsAgainst": 381
         }
       ]
     },
@@ -5097,29 +5097,29 @@
       "teams": [
         {
           "team": "NYG",
-          "sourceOrder": 5,
+          "sourceOrder": 9,
           "wins": 7,
-          "losses": 4,
+          "losses": 5,
           "ties": 1,
-          "pct": 0.625,
-          "differential": 6,
-          "pointsFor": 283,
-          "pointsAgainst": 277
+          "pct": 0.5769231,
+          "differential": -22,
+          "pointsFor": 293,
+          "pointsAgainst": 315
         },
         {
           "team": "WAS",
-          "sourceOrder": 10,
-          "wins": 5,
+          "sourceOrder": 12,
+          "wins": 6,
           "losses": 6,
           "ties": 1,
-          "pct": 0.45833334,
-          "differential": -22,
-          "pointsFor": 265,
-          "pointsAgainst": 287
+          "pct": 0.5,
+          "differential": -19,
+          "pointsFor": 287,
+          "pointsAgainst": 306
         },
         {
           "team": "DAL",
-          "sourceOrder": 11,
+          "sourceOrder": 14,
           "wins": 5,
           "losses": 8,
           "ties": 0,
@@ -5130,14 +5130,14 @@
         },
         {
           "team": "PHI",
-          "sourceOrder": 13,
+          "sourceOrder": 15,
           "wins": 4,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pct": 0.33333334,
-          "differential": -70,
+          "pct": 0.30769232,
+          "differential": -97,
           "pointsFor": 244,
-          "pointsAgainst": 314
+          "pointsAgainst": 341
         }
       ]
     },
@@ -5147,18 +5147,29 @@
       "teams": [
         {
           "team": "CHI",
-          "sourceOrder": 2,
-          "wins": 10,
+          "sourceOrder": 4,
+          "wins": 11,
           "losses": 2,
           "ties": 0,
-          "pct": 0.8333333,
-          "differential": 87,
-          "pointsFor": 328,
-          "pointsAgainst": 241
+          "pct": 0.84615386,
+          "differential": 93,
+          "pointsFor": 357,
+          "pointsAgainst": 264
+        },
+        {
+          "team": "DET",
+          "sourceOrder": 5,
+          "wins": 10,
+          "losses": 3,
+          "ties": 0,
+          "pct": 0.7692308,
+          "differential": 79,
+          "pointsFor": 374,
+          "pointsAgainst": 295
         },
         {
           "team": "MIN",
-          "sourceOrder": 3,
+          "sourceOrder": 6,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -5168,19 +5179,8 @@
           "pointsAgainst": 201
         },
         {
-          "team": "DET",
-          "sourceOrder": 4,
-          "wins": 9,
-          "losses": 3,
-          "ties": 0,
-          "pct": 0.75,
-          "differential": 72,
-          "pointsFor": 343,
-          "pointsAgainst": 271
-        },
-        {
           "team": "GB",
-          "sourceOrder": 6,
+          "sourceOrder": 8,
           "wins": 7,
           "losses": 5,
           "ties": 0,
@@ -5196,48 +5196,48 @@
       "division": "Sur",
       "teams": [
         {
-          "team": "CAR",
-          "sourceOrder": 9,
-          "wins": 6,
-          "losses": 6,
-          "ties": 0,
-          "pct": 0.5,
-          "differential": -10,
-          "pointsFor": 309,
-          "pointsAgainst": 319
-        },
-        {
-          "team": "TB",
-          "sourceOrder": 12,
-          "wins": 4,
-          "losses": 8,
-          "ties": 0,
-          "pct": 0.33333334,
-          "differential": 4,
-          "pointsFor": 263,
-          "pointsAgainst": 259
-        },
-        {
           "team": "ATL",
-          "sourceOrder": 14,
+          "sourceOrder": 2,
           "wins": 3,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pct": 0.25,
-          "differential": -79,
-          "pointsFor": 227,
-          "pointsAgainst": 306
+          "pct": 0.23076923,
+          "differential": -93,
+          "pointsFor": 240,
+          "pointsAgainst": 333
         },
         {
           "team": "NO",
-          "sourceOrder": 15,
+          "sourceOrder": 3,
           "wins": 3,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pct": 0.25,
-          "differential": -65,
-          "pointsFor": 244,
-          "pointsAgainst": 309
+          "pct": 0.23076923,
+          "differential": -82,
+          "pointsFor": 279,
+          "pointsAgainst": 361
+        },
+        {
+          "team": "CAR",
+          "sourceOrder": 10,
+          "wins": 7,
+          "losses": 6,
+          "ties": 0,
+          "pct": 0.53846157,
+          "differential": 7,
+          "pointsFor": 361,
+          "pointsAgainst": 354
+        },
+        {
+          "team": "TB",
+          "sourceOrder": 13,
+          "wins": 5,
+          "losses": 8,
+          "ties": 0,
+          "pct": 0.3846154,
+          "differential": 5,
+          "pointsFor": 296,
+          "pointsAgainst": 291
         }
       ]
     },
@@ -5246,8 +5246,19 @@
       "division": "Oeste",
       "teams": [
         {
-          "team": "ARI",
+          "team": "SF",
           "sourceOrder": 0,
+          "wins": 12,
+          "losses": 1,
+          "ties": 0,
+          "pct": 0.9230769,
+          "differential": 138,
+          "pointsFor": 396,
+          "pointsAgainst": 258
+        },
+        {
+          "team": "ARI",
+          "sourceOrder": 1,
           "wins": 4,
           "losses": 9,
           "ties": 0,
@@ -5257,37 +5268,26 @@
           "pointsAgainst": 388
         },
         {
-          "team": "SF",
-          "sourceOrder": 1,
-          "wins": 11,
-          "losses": 1,
-          "ties": 0,
-          "pct": 0.9166667,
-          "differential": 123,
-          "pointsFor": 369,
-          "pointsAgainst": 246
-        },
-        {
           "team": "SEA",
           "sourceOrder": 7,
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
-          "pct": 0.5833333,
-          "differential": 71,
-          "pointsFor": 276,
-          "pointsAgainst": 205
+          "pct": 0.61538464,
+          "differential": 99,
+          "pointsFor": 314,
+          "pointsAgainst": 215
         },
         {
           "team": "LA",
-          "sourceOrder": 8,
+          "sourceOrder": 11,
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pct": 0.5833333,
-          "differential": 67,
-          "pointsFor": 284,
-          "pointsAgainst": 217
+          "pct": 0.53846157,
+          "differential": 52,
+          "pointsFor": 296,
+          "pointsAgainst": 244
         }
       ]
     }
