@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-14T04:42:09.695Z",
-  "calendarUpdatedAt": "2026-12-14T04:42:09.695Z",
-  "standingsUpdatedAt": "2026-12-14T04:42:09.695Z",
+  "fetchedAt": "2026-12-15T08:41:02.125Z",
+  "calendarUpdatedAt": "2026-12-15T08:41:02.125Z",
+  "standingsUpdatedAt": "2026-12-15T08:41:02.125Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3124,9 +3124,9 @@
       "timeTbd": false,
       "venue": "EverBank Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "final",
+      "awayScore": 9,
+      "homeScore": 27
     },
     {
       "id": "2026_15_SF_LAC",
@@ -3429,6 +3429,36 @@
       "homeScore": null
     },
     {
+      "id": "2026_16_CIN_IND",
+      "phase": "REG",
+      "week": 16,
+      "away": "CIN",
+      "home": "IND",
+      "start": "2026-12-26T21:30:00.000Z",
+      "date": "2026-12-26T18:00:00Z",
+      "timeTbd": false,
+      "venue": "Lucas Oil Stadium",
+      "neutral": false,
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null
+    },
+    {
+      "id": "2026_16_WAS_MIN",
+      "phase": "REG",
+      "week": 16,
+      "away": "WAS",
+      "home": "MIN",
+      "start": "2026-12-27T01:00:00.000Z",
+      "date": "2026-12-26T18:00:00Z",
+      "timeTbd": false,
+      "venue": "U.S. Bank Stadium",
+      "neutral": false,
+      "status": "scheduled",
+      "awayScore": null,
+      "homeScore": null
+    },
+    {
       "id": "2026_16_TB_ATL",
       "phase": "REG",
       "week": 16,
@@ -3459,21 +3489,6 @@
       "homeScore": null
     },
     {
-      "id": "2026_16_CIN_IND",
-      "phase": "REG",
-      "week": 16,
-      "away": "CIN",
-      "home": "IND",
-      "start": "2026-12-27T18:00:00.000Z",
-      "date": "2026-12-27T18:00:00Z",
-      "timeTbd": false,
-      "venue": "Lucas Oil Stadium",
-      "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
-    },
-    {
       "id": "2026_16_LAC_MIA",
       "phase": "REG",
       "week": 16,
@@ -3483,21 +3498,6 @@
       "date": "2026-12-27T18:00:00Z",
       "timeTbd": false,
       "venue": "Hard Rock Stadium",
-      "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
-    },
-    {
-      "id": "2026_16_WAS_MIN",
-      "phase": "REG",
-      "week": 16,
-      "away": "WAS",
-      "home": "MIN",
-      "start": "2026-12-27T18:00:00.000Z",
-      "date": "2026-12-27T18:00:00Z",
-      "timeTbd": false,
-      "venue": "U.S. Bank Stadium",
       "neutral": false,
       "status": "scheduled",
       "awayScore": null,
@@ -4909,13 +4909,13 @@
         {
           "team": "BUF",
           "sourceOrder": 3,
-          "wins": 10,
+          "wins": 11,
           "losses": 2,
           "ties": 0,
-          "pct": 0.8333333,
-          "differential": 106,
-          "pointsFor": 350,
-          "pointsAgainst": 244
+          "pct": 0.84615386,
+          "differential": 109,
+          "pointsFor": 390,
+          "pointsAgainst": 281
         },
         {
           "team": "NE",
@@ -4947,7 +4947,7 @@
       "teams": [
         {
           "team": "CIN",
-          "sourceOrder": 5,
+          "sourceOrder": 6,
           "wins": 9,
           "losses": 4,
           "ties": 0,
@@ -4957,19 +4957,8 @@
           "pointsAgainst": 271
         },
         {
-          "team": "PIT",
-          "sourceOrder": 8,
-          "wins": 8,
-          "losses": 4,
-          "ties": 0,
-          "pct": 0.6666667,
-          "differential": 38,
-          "pointsFor": 254,
-          "pointsAgainst": 216
-        },
-        {
           "team": "CLE",
-          "sourceOrder": 9,
+          "sourceOrder": 8,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -4977,6 +4966,17 @@
           "differential": -4,
           "pointsFor": 255,
           "pointsAgainst": 259
+        },
+        {
+          "team": "PIT",
+          "sourceOrder": 9,
+          "wins": 8,
+          "losses": 5,
+          "ties": 0,
+          "pct": 0.61538464,
+          "differential": 20,
+          "pointsFor": 263,
+          "pointsAgainst": 243
         },
         {
           "team": "BAL",
@@ -5008,14 +5008,14 @@
         },
         {
           "team": "JAX",
-          "sourceOrder": 7,
-          "wins": 8,
+          "sourceOrder": 5,
+          "wins": 9,
           "losses": 4,
           "ties": 0,
-          "pct": 0.6666667,
-          "differential": 119,
-          "pointsFor": 333,
-          "pointsAgainst": 214
+          "pct": 0.6923077,
+          "differential": 137,
+          "pointsFor": 360,
+          "pointsAgainst": 223
         },
         {
           "team": "HOU",
@@ -5069,7 +5069,7 @@
         },
         {
           "team": "KC",
-          "sourceOrder": 6,
+          "sourceOrder": 7,
           "wins": 9,
           "losses": 4,
           "ties": 0,
@@ -5097,7 +5097,7 @@
       "teams": [
         {
           "team": "NYG",
-          "sourceOrder": 9,
+          "sourceOrder": 8,
           "wins": 7,
           "losses": 5,
           "ties": 1,
@@ -5180,14 +5180,14 @@
         },
         {
           "team": "GB",
-          "sourceOrder": 8,
+          "sourceOrder": 11,
           "wins": 7,
-          "losses": 5,
+          "losses": 6,
           "ties": 0,
-          "pct": 0.5833333,
-          "differential": 5,
-          "pointsFor": 272,
-          "pointsAgainst": 267
+          "pct": 0.53846157,
+          "differential": 2,
+          "pointsFor": 309,
+          "pointsAgainst": 307
         }
       ]
     },
@@ -5219,7 +5219,7 @@
         },
         {
           "team": "CAR",
-          "sourceOrder": 10,
+          "sourceOrder": 9,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -5280,7 +5280,7 @@
         },
         {
           "team": "LA",
-          "sourceOrder": 11,
+          "sourceOrder": 10,
           "wins": 7,
           "losses": 6,
           "ties": 0,
