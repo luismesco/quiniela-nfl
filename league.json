@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-18T04:16:09.837Z",
+  "fetchedAt": "2026-12-18T04:21:20.356Z",
   "calendarUpdatedAt": "2026-12-18T04:16:09.837Z",
   "standingsUpdatedAt": "2026-12-18T04:16:09.837Z",
   "standingsSource": "ESPN",
@@ -3141,7 +3141,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 31,
-      "homeScore": 15
+      "homeScore": 21
     },
     {
       "id": "2026_15_SEA_PHI",
