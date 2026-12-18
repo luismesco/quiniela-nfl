@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-18T01:39:47.764Z",
-  "calendarUpdatedAt": "2026-12-18T01:35:41.849Z",
-  "standingsUpdatedAt": "2026-12-18T01:35:41.849Z",
+  "fetchedAt": "2026-12-18T01:40:12.838Z",
+  "calendarUpdatedAt": "2026-12-18T01:40:12.838Z",
+  "standingsUpdatedAt": "2026-12-18T01:40:12.838Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3141,7 +3141,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 7,
-      "homeScore": 6
+      "homeScore": 7
     },
     {
       "id": "2026_15_SEA_PHI",
