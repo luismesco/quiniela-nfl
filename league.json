@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-18T01:15:37.856Z",
+  "fetchedAt": "2026-12-18T01:16:47.250Z",
   "calendarUpdatedAt": "2026-12-18T01:15:37.856Z",
   "standingsUpdatedAt": "2026-12-18T01:15:37.856Z",
   "standingsSource": "ESPN",
@@ -3139,9 +3139,9 @@
       "timeTbd": false,
       "venue": "SoFi Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_15_SEA_PHI",
