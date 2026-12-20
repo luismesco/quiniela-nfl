@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T21:08:30.843Z",
-  "calendarUpdatedAt": "2026-12-20T21:08:18.718Z",
-  "standingsUpdatedAt": "2026-12-20T21:08:18.718Z",
+  "fetchedAt": "2026-12-20T21:08:49.406Z",
+  "calendarUpdatedAt": "2026-12-20T21:08:49.406Z",
+  "standingsUpdatedAt": "2026-12-20T21:08:49.406Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3260,7 +3260,7 @@
       "venue": "Raymond James Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 31,
+      "awayScore": 32,
       "homeScore": 20
     },
     {
