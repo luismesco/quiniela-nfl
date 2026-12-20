@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T18:54:28.553Z",
+  "fetchedAt": "2026-12-20T18:54:58.524Z",
   "calendarUpdatedAt": "2026-12-20T18:52:23.743Z",
   "standingsUpdatedAt": "2026-12-20T18:52:23.743Z",
   "standingsSource": "ESPN",
@@ -3230,7 +3230,7 @@
       "venue": "MetLife Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 3,
+      "awayScore": 9,
       "homeScore": 0
     },
     {
