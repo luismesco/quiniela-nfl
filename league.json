@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T19:42:29.320Z",
-  "calendarUpdatedAt": "2026-12-20T19:41:50.850Z",
-  "standingsUpdatedAt": "2026-12-20T19:41:50.850Z",
+  "fetchedAt": "2026-12-20T19:42:49.455Z",
+  "calendarUpdatedAt": "2026-12-20T19:42:49.455Z",
+  "standingsUpdatedAt": "2026-12-20T19:42:49.455Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3186,7 +3186,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 13,
-      "homeScore": 30
+      "homeScore": 31
     },
     {
       "id": "2026_15_MIA_GB",
