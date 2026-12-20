@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T22:18:02.016Z",
-  "calendarUpdatedAt": "2026-12-20T22:17:52.914Z",
-  "standingsUpdatedAt": "2026-12-20T22:17:52.914Z",
+  "fetchedAt": "2026-12-20T22:18:24.855Z",
+  "calendarUpdatedAt": "2026-12-20T22:18:24.855Z",
+  "standingsUpdatedAt": "2026-12-20T22:18:24.855Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3321,7 +3321,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 6,
-      "homeScore": 6
+      "homeScore": 7
     },
     {
       "id": "2026_15_DEN_LV",
