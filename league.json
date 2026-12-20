@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T20:20:00.022Z",
-  "calendarUpdatedAt": "2026-12-20T20:19:55.428Z",
-  "standingsUpdatedAt": "2026-12-20T20:19:55.428Z",
+  "fetchedAt": "2026-12-20T20:20:25.077Z",
+  "calendarUpdatedAt": "2026-12-20T20:20:25.077Z",
+  "standingsUpdatedAt": "2026-12-20T20:20:25.077Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3201,7 +3201,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 7,
-      "homeScore": 14
+      "homeScore": 20
     },
     {
       "id": "2026_15_JAX_HOU",
