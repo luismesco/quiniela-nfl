@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T04:14:35.166Z",
+  "fetchedAt": "2026-12-20T04:16:37.481Z",
   "calendarUpdatedAt": "2026-12-20T04:14:35.166Z",
   "standingsUpdatedAt": "2026-12-20T04:14:35.166Z",
   "standingsSource": "ESPN",
@@ -3170,7 +3170,7 @@
       "venue": "Highmark Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 21,
+      "awayScore": 27,
       "homeScore": 31
     },
     {
