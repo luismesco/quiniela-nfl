@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T18:48:48.770Z",
+  "fetchedAt": "2026-12-20T18:51:28.481Z",
   "calendarUpdatedAt": "2026-12-20T18:48:48.770Z",
   "standingsUpdatedAt": "2026-12-20T18:48:48.770Z",
   "standingsSource": "ESPN",
@@ -3200,7 +3200,7 @@
       "venue": "Lambeau Field",
       "neutral": false,
       "status": "live",
-      "awayScore": 0,
+      "awayScore": 6,
       "homeScore": 7
     },
     {
