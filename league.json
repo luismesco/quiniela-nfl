@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T04:35:11.372Z",
-  "calendarUpdatedAt": "2026-12-20T04:35:11.372Z",
-  "standingsUpdatedAt": "2026-12-20T04:35:11.372Z",
+  "fetchedAt": "2026-12-20T16:10:07.571Z",
+  "calendarUpdatedAt": "2026-12-20T16:10:07.571Z",
+  "standingsUpdatedAt": "2026-12-20T16:10:07.571Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4896,8 +4896,19 @@
       "division": "Este",
       "teams": [
         {
+          "team": "BUF",
+          "sourceOrder": 0,
+          "wins": 12,
+          "losses": 2,
+          "ties": 0,
+          "pct": 0.85714287,
+          "differential": 115,
+          "pointsFor": 424,
+          "pointsAgainst": 309
+        },
+        {
           "team": "MIA",
-          "sourceOrder": 2,
+          "sourceOrder": 3,
           "wins": 1,
           "losses": 12,
           "ties": 0,
@@ -4905,17 +4916,6 @@
           "differential": -141,
           "pointsFor": 202,
           "pointsAgainst": 343
-        },
-        {
-          "team": "BUF",
-          "sourceOrder": 3,
-          "wins": 11,
-          "losses": 2,
-          "ties": 0,
-          "pct": 0.84615386,
-          "differential": 109,
-          "pointsFor": 390,
-          "pointsAgainst": 281
         },
         {
           "team": "NE",
@@ -4997,7 +4997,7 @@
       "teams": [
         {
           "team": "TEN",
-          "sourceOrder": 0,
+          "sourceOrder": 1,
           "wins": 2,
           "losses": 11,
           "ties": 0,
@@ -5047,7 +5047,7 @@
       "teams": [
         {
           "team": "LAC",
-          "sourceOrder": 1,
+          "sourceOrder": 2,
           "wins": 2,
           "losses": 12,
           "ties": 0,
@@ -5149,12 +5149,12 @@
           "team": "CHI",
           "sourceOrder": 5,
           "wins": 11,
-          "losses": 2,
+          "losses": 3,
           "ties": 0,
-          "pct": 0.84615386,
-          "differential": 93,
-          "pointsFor": 357,
-          "pointsAgainst": 264
+          "pct": 0.78571427,
+          "differential": 87,
+          "pointsFor": 385,
+          "pointsAgainst": 298
         },
         {
           "team": "DET",
