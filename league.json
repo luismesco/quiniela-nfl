@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T01:52:00.484Z",
+  "fetchedAt": "2026-12-20T01:53:05.196Z",
   "calendarUpdatedAt": "2026-12-20T01:52:00.484Z",
   "standingsUpdatedAt": "2026-12-20T01:52:00.484Z",
   "standingsSource": "ESPN",
@@ -3171,7 +3171,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 14,
-      "homeScore": 0
+      "homeScore": 6
     },
     {
       "id": "2026_15_CIN_CAR",
