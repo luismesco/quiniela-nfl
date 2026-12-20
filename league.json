@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T23:53:11.973Z",
+  "fetchedAt": "2026-12-20T23:56:48.639Z",
   "calendarUpdatedAt": "2026-12-20T23:53:11.973Z",
   "standingsUpdatedAt": "2026-12-20T23:53:11.973Z",
   "standingsSource": "ESPN",
@@ -3321,7 +3321,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 20,
-      "homeScore": 23
+      "homeScore": 29
     },
     {
       "id": "2026_15_DEN_LV",
