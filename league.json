@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T22:35:12.609Z",
+  "fetchedAt": "2026-12-20T22:36:02.339Z",
   "calendarUpdatedAt": "2026-12-20T22:35:12.609Z",
   "standingsUpdatedAt": "2026-12-20T22:35:12.609Z",
   "standingsSource": "ESPN",
@@ -3335,7 +3335,7 @@
       "venue": "Allegiant Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 16,
+      "awayScore": 17,
       "homeScore": 13
     },
     {
