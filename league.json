@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T20:19:00.151Z",
-  "calendarUpdatedAt": "2026-12-20T20:15:22.021Z",
-  "standingsUpdatedAt": "2026-12-20T20:15:22.021Z",
+  "fetchedAt": "2026-12-20T20:19:21.561Z",
+  "calendarUpdatedAt": "2026-12-20T20:19:21.561Z",
+  "standingsUpdatedAt": "2026-12-20T20:19:21.561Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3231,7 +3231,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 10,
-      "homeScore": 7
+      "homeScore": 13
     },
     {
       "id": "2026_15_BAL_PIT",
@@ -3275,7 +3275,7 @@
       "venue": "Nissan Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 7,
+      "awayScore": 13,
       "homeScore": 20
     },
     {
