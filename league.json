@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T18:56:28.264Z",
+  "fetchedAt": "2026-12-20T18:56:58.593Z",
   "calendarUpdatedAt": "2026-12-20T18:56:28.264Z",
   "standingsUpdatedAt": "2026-12-20T18:56:28.264Z",
   "standingsSource": "ESPN",
@@ -3185,7 +3185,7 @@
       "venue": "Bank of America Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 7,
+      "awayScore": 10,
       "homeScore": 17
     },
     {
@@ -3276,7 +3276,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 0,
-      "homeScore": 14
+      "homeScore": 17
     },
     {
       "id": "2026_15_ATL_WAS",
