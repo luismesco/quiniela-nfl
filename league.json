@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T23:46:18.421Z",
+  "fetchedAt": "2026-12-20T23:46:48.453Z",
   "calendarUpdatedAt": "2026-12-20T23:46:09.296Z",
   "standingsUpdatedAt": "2026-12-20T23:46:09.296Z",
   "standingsSource": "ESPN",
@@ -3320,7 +3320,7 @@
       "venue": "SoFi Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 13,
+      "awayScore": 19,
       "homeScore": 23
     },
     {
