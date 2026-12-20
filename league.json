@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T21:03:30.792Z",
-  "calendarUpdatedAt": "2026-12-20T21:02:20.174Z",
-  "standingsUpdatedAt": "2026-12-20T21:02:20.174Z",
+  "fetchedAt": "2026-12-20T21:03:49.197Z",
+  "calendarUpdatedAt": "2026-12-20T21:03:49.197Z",
+  "standingsUpdatedAt": "2026-12-20T21:03:49.197Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4957,19 +4957,8 @@
           "pointsAgainst": 271
         },
         {
-          "team": "CLE",
-          "sourceOrder": 8,
-          "wins": 8,
-          "losses": 5,
-          "ties": 0,
-          "pct": 0.61538464,
-          "differential": -4,
-          "pointsFor": 255,
-          "pointsAgainst": 259
-        },
-        {
           "team": "PIT",
-          "sourceOrder": 9,
+          "sourceOrder": 8,
           "wins": 8,
           "losses": 5,
           "ties": 0,
@@ -4977,6 +4966,17 @@
           "differential": 20,
           "pointsFor": 263,
           "pointsAgainst": 243
+        },
+        {
+          "team": "CLE",
+          "sourceOrder": 9,
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pct": 0.5714286,
+          "differential": -12,
+          "pointsFor": 268,
+          "pointsAgainst": 280
         },
         {
           "team": "BAL",
@@ -5097,7 +5097,7 @@
       "teams": [
         {
           "team": "PHI",
-          "sourceOrder": 2,
+          "sourceOrder": 3,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5108,25 +5108,25 @@
         },
         {
           "team": "NYG",
-          "sourceOrder": 10,
-          "wins": 7,
+          "sourceOrder": 9,
+          "wins": 8,
           "losses": 5,
           "ties": 1,
-          "pct": 0.5769231,
-          "differential": -22,
-          "pointsFor": 293,
-          "pointsAgainst": 315
+          "pct": 0.60714287,
+          "differential": -14,
+          "pointsFor": 314,
+          "pointsAgainst": 328
         },
         {
           "team": "WAS",
           "sourceOrder": 13,
           "wins": 6,
-          "losses": 6,
+          "losses": 7,
           "ties": 1,
-          "pct": 0.5,
-          "differential": -19,
-          "pointsFor": 287,
-          "pointsAgainst": 306
+          "pct": 0.4642857,
+          "differential": -20,
+          "pointsFor": 308,
+          "pointsAgainst": 328
         },
         {
           "team": "DAL",
@@ -5180,7 +5180,7 @@
         },
         {
           "team": "GB",
-          "sourceOrder": 9,
+          "sourceOrder": 10,
           "wins": 8,
           "losses": 6,
           "ties": 0,
@@ -5197,14 +5197,14 @@
       "teams": [
         {
           "team": "ATL",
-          "sourceOrder": 3,
-          "wins": 3,
+          "sourceOrder": 2,
+          "wins": 4,
           "losses": 10,
           "ties": 0,
-          "pct": 0.23076923,
-          "differential": -93,
-          "pointsFor": 240,
-          "pointsAgainst": 333
+          "pct": 0.2857143,
+          "differential": -92,
+          "pointsFor": 262,
+          "pointsAgainst": 354
         },
         {
           "team": "NO",
