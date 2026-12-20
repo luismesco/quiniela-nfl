@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T19:31:59.187Z",
-  "calendarUpdatedAt": "2026-12-20T19:31:50.128Z",
-  "standingsUpdatedAt": "2026-12-20T19:31:50.128Z",
+  "fetchedAt": "2026-12-20T19:32:25.750Z",
+  "calendarUpdatedAt": "2026-12-20T19:32:25.750Z",
+  "standingsUpdatedAt": "2026-12-20T19:32:25.750Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3275,7 +3275,7 @@
       "venue": "Nissan Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 6,
+      "awayScore": 7,
       "homeScore": 20
     },
     {
