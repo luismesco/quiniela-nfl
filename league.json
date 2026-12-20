@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T20:51:30.616Z",
-  "calendarUpdatedAt": "2026-12-20T20:49:29.057Z",
-  "standingsUpdatedAt": "2026-12-20T20:49:29.057Z",
+  "fetchedAt": "2026-12-20T20:52:02.830Z",
+  "calendarUpdatedAt": "2026-12-20T20:52:02.830Z",
+  "standingsUpdatedAt": "2026-12-20T20:52:02.830Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4910,12 +4910,12 @@
           "team": "MIA",
           "sourceOrder": 3,
           "wins": 1,
-          "losses": 12,
+          "losses": 13,
           "ties": 0,
-          "pct": 0.07692308,
-          "differential": -141,
-          "pointsFor": 202,
-          "pointsAgainst": 343
+          "pct": 0.071428575,
+          "differential": -162,
+          "pointsFor": 209,
+          "pointsAgainst": 371
         },
         {
           "team": "NE",
@@ -5108,7 +5108,7 @@
         },
         {
           "team": "NYG",
-          "sourceOrder": 9,
+          "sourceOrder": 10,
           "wins": 7,
           "losses": 5,
           "ties": 1,
@@ -5180,14 +5180,14 @@
         },
         {
           "team": "GB",
-          "sourceOrder": 12,
-          "wins": 7,
+          "sourceOrder": 9,
+          "wins": 8,
           "losses": 6,
           "ties": 0,
-          "pct": 0.53846157,
-          "differential": 2,
-          "pointsFor": 309,
-          "pointsAgainst": 307
+          "pct": 0.5714286,
+          "differential": 23,
+          "pointsFor": 337,
+          "pointsAgainst": 314
         }
       ]
     },
@@ -5219,7 +5219,7 @@
         },
         {
           "team": "CAR",
-          "sourceOrder": 10,
+          "sourceOrder": 11,
           "wins": 7,
           "losses": 6,
           "ties": 0,
@@ -5280,7 +5280,7 @@
         },
         {
           "team": "LA",
-          "sourceOrder": 11,
+          "sourceOrder": 12,
           "wins": 7,
           "losses": 6,
           "ties": 0,
