@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T21:22:32.930Z",
+  "fetchedAt": "2026-12-20T21:26:01.130Z",
   "calendarUpdatedAt": "2026-12-20T21:22:32.930Z",
   "standingsUpdatedAt": "2026-12-20T21:22:32.930Z",
   "standingsSource": "ESPN",
@@ -3319,9 +3319,9 @@
       "timeTbd": false,
       "venue": "SoFi Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_15_DEN_LV",
@@ -3334,9 +3334,9 @@
       "timeTbd": false,
       "venue": "Allegiant Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_15_DET_MIN",
