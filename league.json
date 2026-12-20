@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T21:26:01.130Z",
-  "calendarUpdatedAt": "2026-12-20T21:22:32.930Z",
-  "standingsUpdatedAt": "2026-12-20T21:22:32.930Z",
+  "fetchedAt": "2026-12-20T21:26:22.649Z",
+  "calendarUpdatedAt": "2026-12-20T21:26:22.649Z",
+  "standingsUpdatedAt": "2026-12-20T21:26:22.649Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5097,7 +5097,7 @@
       "teams": [
         {
           "team": "PHI",
-          "sourceOrder": 3,
+          "sourceOrder": 5,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5108,7 +5108,7 @@
         },
         {
           "team": "NYG",
-          "sourceOrder": 9,
+          "sourceOrder": 10,
           "wins": 8,
           "losses": 5,
           "ties": 1,
@@ -5130,7 +5130,7 @@
         },
         {
           "team": "DAL",
-          "sourceOrder": 15,
+          "sourceOrder": 14,
           "wins": 5,
           "losses": 8,
           "ties": 0,
@@ -5147,7 +5147,7 @@
       "teams": [
         {
           "team": "CHI",
-          "sourceOrder": 5,
+          "sourceOrder": 6,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -5158,7 +5158,7 @@
         },
         {
           "team": "DET",
-          "sourceOrder": 6,
+          "sourceOrder": 7,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -5169,7 +5169,7 @@
         },
         {
           "team": "MIN",
-          "sourceOrder": 7,
+          "sourceOrder": 8,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -5196,8 +5196,19 @@
       "division": "Sur",
       "teams": [
         {
+          "team": "CAR",
+          "sourceOrder": 1,
+          "wins": 8,
+          "losses": 6,
+          "ties": 0,
+          "pct": 0.5714286,
+          "differential": 32,
+          "pointsFor": 406,
+          "pointsAgainst": 374
+        },
+        {
           "team": "ATL",
-          "sourceOrder": 2,
+          "sourceOrder": 3,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5209,35 +5220,24 @@
         {
           "team": "NO",
           "sourceOrder": 4,
-          "wins": 3,
+          "wins": 4,
           "losses": 10,
           "ties": 0,
-          "pct": 0.23076923,
-          "differential": -82,
-          "pointsFor": 279,
-          "pointsAgainst": 361
-        },
-        {
-          "team": "CAR",
-          "sourceOrder": 10,
-          "wins": 8,
-          "losses": 6,
-          "ties": 0,
-          "pct": 0.5714286,
-          "differential": 32,
-          "pointsFor": 406,
-          "pointsAgainst": 374
+          "pct": 0.2857143,
+          "differential": -70,
+          "pointsFor": 311,
+          "pointsAgainst": 381
         },
         {
           "team": "TB",
-          "sourceOrder": 14,
+          "sourceOrder": 15,
           "wins": 5,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pct": 0.3846154,
-          "differential": 5,
-          "pointsFor": 296,
-          "pointsAgainst": 291
+          "pct": 0.35714287,
+          "differential": -7,
+          "pointsFor": 316,
+          "pointsAgainst": 323
         }
       ]
     },
@@ -5258,7 +5258,7 @@
         },
         {
           "team": "ARI",
-          "sourceOrder": 1,
+          "sourceOrder": 2,
           "wins": 4,
           "losses": 9,
           "ties": 0,
@@ -5269,7 +5269,7 @@
         },
         {
           "team": "SEA",
-          "sourceOrder": 8,
+          "sourceOrder": 9,
           "wins": 9,
           "losses": 5,
           "ties": 0,
