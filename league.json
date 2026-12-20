@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T20:06:35.234Z",
+  "fetchedAt": "2026-12-20T20:06:59.786Z",
   "calendarUpdatedAt": "2026-12-20T20:06:35.234Z",
   "standingsUpdatedAt": "2026-12-20T20:06:35.234Z",
   "standingsSource": "ESPN",
@@ -3290,7 +3290,7 @@
       "venue": "Northwest Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 13,
+      "awayScore": 14,
       "homeScore": 14
     },
     {
