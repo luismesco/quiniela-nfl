@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T18:03:45.649Z",
+  "fetchedAt": "2026-12-20T18:03:57.742Z",
   "calendarUpdatedAt": "2026-12-20T18:03:45.649Z",
   "standingsUpdatedAt": "2026-12-20T18:03:45.649Z",
   "standingsSource": "ESPN",
@@ -3289,9 +3289,9 @@
       "timeTbd": false,
       "venue": "Northwest Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_15_NYJ_ARI",
