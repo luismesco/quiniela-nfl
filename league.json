@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-20T19:50:29.616Z",
+  "fetchedAt": "2026-12-20T19:54:59.675Z",
   "calendarUpdatedAt": "2026-12-20T19:50:18.803Z",
   "standingsUpdatedAt": "2026-12-20T19:50:18.803Z",
   "standingsSource": "ESPN",
@@ -3231,7 +3231,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 10,
-      "homeScore": 0
+      "homeScore": 6
     },
     {
       "id": "2026_15_BAL_PIT",
