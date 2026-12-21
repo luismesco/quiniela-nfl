@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-21T00:22:19.192Z",
-  "calendarUpdatedAt": "2026-12-21T00:21:07.109Z",
-  "standingsUpdatedAt": "2026-12-21T00:21:07.109Z",
+  "fetchedAt": "2026-12-21T00:22:30.852Z",
+  "calendarUpdatedAt": "2026-12-21T00:22:30.852Z",
+  "standingsUpdatedAt": "2026-12-21T00:22:30.852Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5096,8 +5096,19 @@
       "division": "Este",
       "teams": [
         {
+          "team": "DAL",
+          "sourceOrder": 3,
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pct": 0.35714287,
+          "differential": -9,
+          "pointsFor": 408,
+          "pointsAgainst": 417
+        },
+        {
           "team": "PHI",
-          "sourceOrder": 6,
+          "sourceOrder": 7,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5108,7 +5119,7 @@
         },
         {
           "team": "NYG",
-          "sourceOrder": 11,
+          "sourceOrder": 12,
           "wins": 8,
           "losses": 5,
           "ties": 1,
@@ -5119,7 +5130,7 @@
         },
         {
           "team": "WAS",
-          "sourceOrder": 14,
+          "sourceOrder": 15,
           "wins": 6,
           "losses": 7,
           "ties": 1,
@@ -5127,17 +5138,6 @@
           "differential": -20,
           "pointsFor": 308,
           "pointsAgainst": 328
-        },
-        {
-          "team": "DAL",
-          "sourceOrder": 15,
-          "wins": 5,
-          "losses": 8,
-          "ties": 0,
-          "pct": 0.3846154,
-          "differential": -2,
-          "pointsFor": 385,
-          "pointsAgainst": 387
         }
       ]
     },
@@ -5147,7 +5147,7 @@
       "teams": [
         {
           "team": "CHI",
-          "sourceOrder": 7,
+          "sourceOrder": 8,
           "wins": 11,
           "losses": 3,
           "ties": 0,
@@ -5158,7 +5158,7 @@
         },
         {
           "team": "DET",
-          "sourceOrder": 8,
+          "sourceOrder": 9,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -5169,7 +5169,7 @@
         },
         {
           "team": "MIN",
-          "sourceOrder": 9,
+          "sourceOrder": 10,
           "wins": 10,
           "losses": 3,
           "ties": 0,
@@ -5180,7 +5180,7 @@
         },
         {
           "team": "GB",
-          "sourceOrder": 12,
+          "sourceOrder": 14,
           "wins": 8,
           "losses": 6,
           "ties": 0,
@@ -5219,7 +5219,7 @@
         },
         {
           "team": "ATL",
-          "sourceOrder": 3,
+          "sourceOrder": 4,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5230,7 +5230,7 @@
         },
         {
           "team": "NO",
-          "sourceOrder": 5,
+          "sourceOrder": 6,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5258,7 +5258,7 @@
         },
         {
           "team": "ARI",
-          "sourceOrder": 4,
+          "sourceOrder": 5,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5269,7 +5269,7 @@
         },
         {
           "team": "SEA",
-          "sourceOrder": 10,
+          "sourceOrder": 11,
           "wins": 9,
           "losses": 5,
           "ties": 0,
@@ -5281,13 +5281,13 @@
         {
           "team": "LA",
           "sourceOrder": 13,
-          "wins": 7,
+          "wins": 8,
           "losses": 6,
           "ties": 0,
-          "pct": 0.53846157,
-          "differential": 52,
-          "pointsFor": 296,
-          "pointsAgainst": 244
+          "pct": 0.5714286,
+          "differential": 59,
+          "pointsFor": 326,
+          "pointsAgainst": 267
         }
       ]
     }
