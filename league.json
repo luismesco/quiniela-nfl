@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-21T04:17:58.712Z",
-  "calendarUpdatedAt": "2026-12-21T04:17:58.712Z",
-  "standingsUpdatedAt": "2026-12-21T04:17:58.712Z",
+  "fetchedAt": "2026-12-21T04:26:28.110Z",
+  "calendarUpdatedAt": "2026-12-21T04:26:28.110Z",
+  "standingsUpdatedAt": "2026-12-21T04:26:28.110Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5159,24 +5159,24 @@
         {
           "team": "DET",
           "sourceOrder": 9,
-          "wins": 10,
+          "wins": 11,
           "losses": 3,
           "ties": 0,
-          "pct": 0.7692308,
-          "differential": 79,
-          "pointsFor": 374,
-          "pointsAgainst": 295
+          "pct": 0.78571427,
+          "differential": 82,
+          "pointsFor": 401,
+          "pointsAgainst": 319
         },
         {
           "team": "MIN",
           "sourceOrder": 10,
           "wins": 10,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "pct": 0.7692308,
-          "differential": 53,
-          "pointsFor": 254,
-          "pointsAgainst": 201
+          "pct": 0.71428573,
+          "differential": 50,
+          "pointsFor": 278,
+          "pointsAgainst": 228
         },
         {
           "team": "GB",
