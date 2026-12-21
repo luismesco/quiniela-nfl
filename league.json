@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-21T00:32:49.299Z",
-  "calendarUpdatedAt": "2026-12-21T00:27:35.632Z",
-  "standingsUpdatedAt": "2026-12-21T00:27:35.632Z",
+  "fetchedAt": "2026-12-21T00:33:08.894Z",
+  "calendarUpdatedAt": "2026-12-21T00:33:08.894Z",
+  "standingsUpdatedAt": "2026-12-21T00:33:08.894Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5030,7 +5030,7 @@
         },
         {
           "team": "HOU",
-          "sourceOrder": 14,
+          "sourceOrder": 13,
           "wins": 5,
           "losses": 9,
           "ties": 0,
@@ -5059,13 +5059,13 @@
         {
           "team": "DEN",
           "sourceOrder": 7,
-          "wins": 10,
+          "wins": 11,
           "losses": 3,
           "ties": 0,
-          "pct": 0.7692308,
-          "differential": 37,
-          "pointsFor": 306,
-          "pointsAgainst": 269
+          "pct": 0.78571427,
+          "differential": 38,
+          "pointsFor": 337,
+          "pointsAgainst": 299
         },
         {
           "team": "KC",
@@ -5080,14 +5080,14 @@
         },
         {
           "team": "LV",
-          "sourceOrder": 13,
+          "sourceOrder": 14,
           "wins": 5,
-          "losses": 8,
+          "losses": 9,
           "ties": 0,
-          "pct": 0.3846154,
-          "differential": -72,
-          "pointsFor": 309,
-          "pointsAgainst": 381
+          "pct": 0.35714287,
+          "differential": -73,
+          "pointsFor": 339,
+          "pointsAgainst": 412
         }
       ]
     },
