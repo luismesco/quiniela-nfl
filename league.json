@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-22T01:22:58.142Z",
+  "fetchedAt": "2026-12-22T01:24:52.782Z",
   "calendarUpdatedAt": "2026-12-22T01:22:58.142Z",
   "standingsUpdatedAt": "2026-12-22T01:22:58.142Z",
   "standingsSource": "ESPN",
@@ -3365,7 +3365,7 @@
       "venue": "Arrowhead Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 0,
+      "awayScore": 6,
       "homeScore": 0
     },
     {
