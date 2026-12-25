@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-25T19:26:46.530Z",
+  "fetchedAt": "2026-12-25T19:27:00.609Z",
   "calendarUpdatedAt": "2026-12-25T19:26:46.530Z",
   "standingsUpdatedAt": "2026-12-25T19:26:46.530Z",
   "standingsSource": "ESPN",
@@ -3395,7 +3395,7 @@
       "venue": "Soldier Field",
       "neutral": false,
       "status": "live",
-      "awayScore": 7,
+      "awayScore": 10,
       "homeScore": 7
     },
     {
