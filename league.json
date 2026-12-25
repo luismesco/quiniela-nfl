@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-25T03:52:49.425Z",
+  "fetchedAt": "2026-12-25T03:55:18.878Z",
   "calendarUpdatedAt": "2026-12-25T03:52:49.425Z",
   "standingsUpdatedAt": "2026-12-25T03:52:49.425Z",
   "standingsSource": "ESPN",
@@ -3381,7 +3381,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 10,
-      "homeScore": 10
+      "homeScore": 13
     },
     {
       "id": "2026_16_GB_CHI",
