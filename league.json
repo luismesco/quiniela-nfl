@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-25T21:39:18.619Z",
+  "fetchedAt": "2026-12-25T21:41:02.803Z",
   "calendarUpdatedAt": "2026-12-25T21:39:18.619Z",
   "standingsUpdatedAt": "2026-12-25T21:39:18.619Z",
   "standingsSource": "ESPN",
@@ -3409,9 +3409,9 @@
       "timeTbd": false,
       "venue": "Empower Field at Mile High",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_16_LA_SEA",
