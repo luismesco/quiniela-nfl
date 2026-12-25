@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-25T02:37:50.138Z",
+  "fetchedAt": "2026-12-25T02:38:46.996Z",
   "calendarUpdatedAt": "2026-12-25T02:37:50.138Z",
   "standingsUpdatedAt": "2026-12-25T02:37:50.138Z",
   "standingsSource": "ESPN",
@@ -3380,7 +3380,7 @@
       "venue": "Lincoln Financial Field",
       "neutral": false,
       "status": "live",
-      "awayScore": 7,
+      "awayScore": 10,
       "homeScore": 7
     },
     {
