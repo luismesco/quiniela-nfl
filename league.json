@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-26T22:53:24.258Z",
+  "fetchedAt": "2026-12-26T22:58:04.098Z",
   "calendarUpdatedAt": "2026-12-26T22:53:24.258Z",
   "standingsUpdatedAt": "2026-12-26T22:53:24.258Z",
   "standingsSource": "ESPN",
@@ -3441,7 +3441,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 20,
-      "homeScore": 13
+      "homeScore": 16
     },
     {
       "id": "2026_16_WAS_MIN",
