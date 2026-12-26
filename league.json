@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-26T00:40:08.587Z",
+  "fetchedAt": "2026-12-26T00:44:20.145Z",
   "calendarUpdatedAt": "2026-12-26T00:40:08.587Z",
   "standingsUpdatedAt": "2026-12-26T00:40:08.587Z",
   "standingsSource": "ESPN",
@@ -3410,7 +3410,7 @@
       "venue": "Empower Field at Mile High",
       "neutral": false,
       "status": "live",
-      "awayScore": 17,
+      "awayScore": 23,
       "homeScore": 20
     },
     {
