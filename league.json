@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T00:19:35.060Z",
+  "fetchedAt": "2026-12-27T00:20:05.265Z",
   "calendarUpdatedAt": "2026-12-27T00:19:35.060Z",
   "standingsUpdatedAt": "2026-12-27T00:19:35.060Z",
   "standingsSource": "ESPN",
@@ -3440,7 +3440,7 @@
       "venue": "Lucas Oil Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 40,
+      "awayScore": 41,
       "homeScore": 16
     },
     {
