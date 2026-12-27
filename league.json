@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T21:23:08.169Z",
+  "fetchedAt": "2026-12-27T21:25:50.818Z",
   "calendarUpdatedAt": "2026-12-27T21:23:08.169Z",
   "standingsUpdatedAt": "2026-12-27T21:23:08.169Z",
   "standingsSource": "ESPN",
@@ -3574,9 +3574,9 @@
       "timeTbd": false,
       "venue": "Arrowhead Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_16_JAX_DAL",
