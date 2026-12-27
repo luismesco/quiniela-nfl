@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T21:08:50.536Z",
-  "calendarUpdatedAt": "2026-12-27T21:07:44.781Z",
-  "standingsUpdatedAt": "2026-12-27T21:07:44.781Z",
+  "fetchedAt": "2026-12-27T21:09:10.555Z",
+  "calendarUpdatedAt": "2026-12-27T21:09:10.555Z",
+  "standingsUpdatedAt": "2026-12-27T21:09:10.555Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3514,7 +3514,7 @@
       "timeTbd": false,
       "venue": "Caesars Superdome",
       "neutral": false,
-      "status": "live",
+      "status": "final",
       "awayScore": 16,
       "homeScore": 41
     },
@@ -4921,12 +4921,12 @@
           "team": "MIA",
           "sourceOrder": 10,
           "wins": 1,
-          "losses": 13,
+          "losses": 14,
           "ties": 0,
-          "pct": 0.071428575,
-          "differential": -162,
-          "pointsFor": 209,
-          "pointsAgainst": 371
+          "pct": 0.06666667,
+          "differential": -164,
+          "pointsFor": 229,
+          "pointsAgainst": 393
         },
         {
           "team": "NE",
@@ -5070,13 +5070,13 @@
         {
           "team": "LAC",
           "sourceOrder": 9,
-          "wins": 2,
+          "wins": 3,
           "losses": 12,
           "ties": 0,
-          "pct": 0.14285715,
-          "differential": -118,
-          "pointsFor": 252,
-          "pointsAgainst": 370
+          "pct": 0.2,
+          "differential": -116,
+          "pointsFor": 274,
+          "pointsAgainst": 390
         },
         {
           "team": "KC",
@@ -5209,28 +5209,17 @@
         {
           "team": "TB",
           "sourceOrder": 4,
-          "wins": 5,
+          "wins": 6,
           "losses": 9,
           "ties": 0,
-          "pct": 0.35714287,
-          "differential": -7,
-          "pointsFor": 316,
-          "pointsAgainst": 323
-        },
-        {
-          "team": "ATL",
-          "sourceOrder": 6,
-          "wins": 4,
-          "losses": 10,
-          "ties": 0,
-          "pct": 0.2857143,
-          "differential": -92,
-          "pointsFor": 262,
-          "pointsAgainst": 354
+          "pct": 0.4,
+          "differential": 10,
+          "pointsFor": 342,
+          "pointsAgainst": 332
         },
         {
           "team": "NO",
-          "sourceOrder": 8,
+          "sourceOrder": 7,
           "wins": 4,
           "losses": 10,
           "ties": 0,
@@ -5238,6 +5227,17 @@
           "differential": -70,
           "pointsFor": 311,
           "pointsAgainst": 381
+        },
+        {
+          "team": "ATL",
+          "sourceOrder": 8,
+          "wins": 4,
+          "losses": 11,
+          "ties": 0,
+          "pct": 0.26666668,
+          "differential": -109,
+          "pointsFor": 271,
+          "pointsAgainst": 380
         }
       ]
     },
@@ -5258,7 +5258,7 @@
         },
         {
           "team": "ARI",
-          "sourceOrder": 7,
+          "sourceOrder": 6,
           "wins": 4,
           "losses": 10,
           "ties": 0,
