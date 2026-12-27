@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T18:41:35.165Z",
+  "fetchedAt": "2026-12-27T18:42:17.988Z",
   "calendarUpdatedAt": "2026-12-27T18:41:35.165Z",
   "standingsUpdatedAt": "2026-12-27T18:41:35.165Z",
   "standingsSource": "ESPN",
@@ -3485,7 +3485,7 @@
       "venue": "M&T Bank Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 3,
+      "awayScore": 6,
       "homeScore": 7
     },
     {
