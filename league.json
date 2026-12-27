@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T00:42:35.640Z",
-  "calendarUpdatedAt": "2026-12-27T00:37:26.398Z",
-  "standingsUpdatedAt": "2026-12-27T00:37:26.398Z",
+  "fetchedAt": "2026-12-27T00:42:56.503Z",
+  "calendarUpdatedAt": "2026-12-27T00:42:56.503Z",
+  "standingsUpdatedAt": "2026-12-27T00:42:56.503Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4959,13 +4959,13 @@
         {
           "team": "CIN",
           "sourceOrder": 11,
-          "wins": 9,
+          "wins": 10,
           "losses": 5,
           "ties": 0,
-          "pct": 0.64285713,
-          "differential": 61,
-          "pointsFor": 377,
-          "pointsAgainst": 316
+          "pct": 0.6666667,
+          "differential": 79,
+          "pointsFor": 418,
+          "pointsAgainst": 339
         },
         {
           "team": "PIT",
@@ -5021,12 +5021,12 @@
           "team": "IND",
           "sourceOrder": 6,
           "wins": 4,
-          "losses": 10,
+          "losses": 11,
           "ties": 0,
-          "pct": 0.2857143,
-          "differential": -69,
-          "pointsFor": 282,
-          "pointsAgainst": 351
+          "pct": 0.26666668,
+          "differential": -87,
+          "pointsFor": 305,
+          "pointsAgainst": 392
         },
         {
           "team": "TEN",
