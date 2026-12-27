@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T22:15:43.290Z",
+  "fetchedAt": "2026-12-27T22:20:51.824Z",
   "calendarUpdatedAt": "2026-12-27T22:15:43.290Z",
   "standingsUpdatedAt": "2026-12-27T22:15:43.290Z",
   "standingsSource": "ESPN",
@@ -3561,7 +3561,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 0,
-      "homeScore": 10
+      "homeScore": 13
     },
     {
       "id": "2026_16_SF_KC",
