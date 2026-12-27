@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T23:50:22.918Z",
+  "fetchedAt": "2026-12-27T23:50:34.235Z",
   "calendarUpdatedAt": "2026-12-27T23:50:22.918Z",
   "standingsUpdatedAt": "2026-12-27T23:50:22.918Z",
   "standingsSource": "ESPN",
@@ -3576,7 +3576,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 9,
-      "homeScore": 19
+      "homeScore": 20
     },
     {
       "id": "2026_16_JAX_DAL",
