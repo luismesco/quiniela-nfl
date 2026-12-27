@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T01:17:11.882Z",
+  "fetchedAt": "2026-12-27T01:20:36.372Z",
   "calendarUpdatedAt": "2026-12-27T01:17:11.882Z",
   "standingsUpdatedAt": "2026-12-27T01:17:11.882Z",
   "standingsSource": "ESPN",
@@ -3456,7 +3456,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 0,
-      "homeScore": 0
+      "homeScore": 7
     },
     {
       "id": "2026_16_TB_ATL",
