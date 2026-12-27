@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T21:31:41.282Z",
+  "fetchedAt": "2026-12-27T21:33:20.998Z",
   "calendarUpdatedAt": "2026-12-27T21:31:41.282Z",
   "standingsUpdatedAt": "2026-12-27T21:31:41.282Z",
   "standingsSource": "ESPN",
@@ -3484,9 +3484,9 @@
       "timeTbd": false,
       "venue": "M&T Bank Stadium",
       "neutral": false,
-      "status": "live",
+      "status": "final",
       "awayScore": 20,
-      "homeScore": 20
+      "homeScore": 23
     },
     {
       "id": "2026_16_LAC_MIA",
