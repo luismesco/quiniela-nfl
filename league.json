@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T01:10:26.507Z",
+  "fetchedAt": "2026-12-27T01:11:06.115Z",
   "calendarUpdatedAt": "2026-12-27T01:10:26.507Z",
   "standingsUpdatedAt": "2026-12-27T01:10:26.507Z",
   "standingsSource": "ESPN",
@@ -3454,9 +3454,9 @@
       "timeTbd": false,
       "venue": "U.S. Bank Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_16_TB_ATL",
