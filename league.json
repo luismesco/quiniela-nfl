@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-27T18:13:47.565Z",
-  "calendarUpdatedAt": "2026-12-27T18:13:35.638Z",
-  "standingsUpdatedAt": "2026-12-27T18:13:35.638Z",
+  "fetchedAt": "2026-12-27T18:14:07.048Z",
+  "calendarUpdatedAt": "2026-12-27T18:14:07.048Z",
+  "standingsUpdatedAt": "2026-12-27T18:14:07.048Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3486,7 +3486,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 0,
-      "homeScore": 0
+      "homeScore": 6
     },
     {
       "id": "2026_16_LAC_MIA",
