@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-28T04:01:38.391Z",
-  "calendarUpdatedAt": "2026-12-28T03:57:00.170Z",
-  "standingsUpdatedAt": "2026-12-28T03:57:00.170Z",
+  "fetchedAt": "2026-12-28T04:01:57.353Z",
+  "calendarUpdatedAt": "2026-12-28T04:01:57.353Z",
+  "standingsUpdatedAt": "2026-12-28T04:01:57.353Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -3590,7 +3590,7 @@
       "venue": "AT&T Stadium",
       "neutral": false,
       "status": "live",
-      "awayScore": 26,
+      "awayScore": 27,
       "homeScore": 24
     },
     {
