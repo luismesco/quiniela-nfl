@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-28T00:25:04.691Z",
-  "calendarUpdatedAt": "2026-12-28T00:20:05.694Z",
-  "standingsUpdatedAt": "2026-12-28T00:20:05.694Z",
+  "fetchedAt": "2026-12-28T00:25:24.313Z",
+  "calendarUpdatedAt": "2026-12-28T00:25:24.313Z",
+  "standingsUpdatedAt": "2026-12-28T00:25:24.313Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -5081,13 +5081,13 @@
         {
           "team": "KC",
           "sourceOrder": 12,
-          "wins": 9,
+          "wins": 10,
           "losses": 5,
           "ties": 0,
-          "pct": 0.64285713,
-          "differential": 99,
-          "pointsFor": 338,
-          "pointsAgainst": 239
+          "pct": 0.6666667,
+          "differential": 110,
+          "pointsFor": 358,
+          "pointsAgainst": 248
         }
       ]
     },
@@ -5249,12 +5249,12 @@
           "team": "SF",
           "sourceOrder": 0,
           "wins": 13,
-          "losses": 1,
+          "losses": 2,
           "ties": 0,
-          "pct": 0.9285714,
-          "differential": 148,
-          "pointsFor": 427,
-          "pointsAgainst": 279
+          "pct": 0.8666667,
+          "differential": 137,
+          "pointsFor": 436,
+          "pointsAgainst": 299
         },
         {
           "team": "ARI",
