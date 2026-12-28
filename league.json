@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-28T01:20:30.452Z",
+  "fetchedAt": "2026-12-28T01:23:05.669Z",
   "calendarUpdatedAt": "2026-12-28T01:20:30.452Z",
   "standingsUpdatedAt": "2026-12-28T01:20:30.452Z",
   "standingsSource": "ESPN",
@@ -3589,9 +3589,9 @@
       "timeTbd": false,
       "venue": "AT&T Stadium",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 0
     },
     {
       "id": "2026_16_NYG_DET",
