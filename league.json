@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-28T02:50:01.331Z",
+  "fetchedAt": "2026-12-28T02:52:07.435Z",
   "calendarUpdatedAt": "2026-12-28T02:50:01.331Z",
   "standingsUpdatedAt": "2026-12-28T02:50:01.331Z",
   "standingsSource": "ESPN",
@@ -3591,7 +3591,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 17,
-      "homeScore": 10
+      "homeScore": 17
     },
     {
       "id": "2026_16_NYG_DET",
