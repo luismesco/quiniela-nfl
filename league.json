@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-28T21:31:19.511Z",
+  "fetchedAt": "2026-12-29T02:17:27.292Z",
   "calendarUpdatedAt": "2026-12-28T21:31:19.511Z",
   "standingsUpdatedAt": "2026-12-28T21:31:19.511Z",
   "standingsSource": "ESPN",
@@ -3604,9 +3604,9 @@
       "timeTbd": false,
       "venue": "Ford Field",
       "neutral": false,
-      "status": "scheduled",
-      "awayScore": null,
-      "homeScore": null
+      "status": "live",
+      "awayScore": 0,
+      "homeScore": 7
     },
     {
       "id": "2026_17_BAL_CIN",
