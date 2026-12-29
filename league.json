@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-29T03:47:58.832Z",
+  "fetchedAt": "2026-12-29T03:49:29.026Z",
   "calendarUpdatedAt": "2026-12-29T03:43:02.377Z",
   "standingsUpdatedAt": "2026-12-29T03:43:02.377Z",
   "standingsSource": "ESPN",
@@ -3605,7 +3605,7 @@
       "venue": "Ford Field",
       "neutral": false,
       "status": "live",
-      "awayScore": 7,
+      "awayScore": 10,
       "homeScore": 14
     },
     {
