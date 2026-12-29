@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2026-12-29T02:28:46.723Z",
+  "fetchedAt": "2026-12-29T02:31:27.528Z",
   "calendarUpdatedAt": "2026-12-29T02:28:46.723Z",
   "standingsUpdatedAt": "2026-12-29T02:28:46.723Z",
   "standingsSource": "ESPN",
@@ -3606,7 +3606,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 0,
-      "homeScore": 7
+      "homeScore": 13
     },
     {
       "id": "2026_17_BAL_CIN",
