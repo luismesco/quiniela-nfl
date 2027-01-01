@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2027-01-01T04:40:30.340Z",
-  "calendarUpdatedAt": "2027-01-01T04:40:30.340Z",
-  "standingsUpdatedAt": "2027-01-01T04:40:30.340Z",
+  "fetchedAt": "2027-01-01T18:52:32.639Z",
+  "calendarUpdatedAt": "2027-01-01T18:52:32.639Z",
+  "standingsUpdatedAt": "2027-01-01T18:52:32.639Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
@@ -4908,7 +4908,7 @@
         },
         {
           "team": "NYJ",
-          "sourceOrder": 3,
+          "sourceOrder": 4,
           "wins": 6,
           "losses": 9,
           "ties": 0,
@@ -4919,7 +4919,7 @@
         },
         {
           "team": "MIA",
-          "sourceOrder": 10,
+          "sourceOrder": 11,
           "wins": 1,
           "losses": 14,
           "ties": 0,
@@ -4946,26 +4946,26 @@
       "division": "Norte",
       "teams": [
         {
-          "team": "BAL",
-          "sourceOrder": 6,
-          "wins": 5,
-          "losses": 9,
-          "ties": 1,
-          "pct": 0.36666667,
-          "differential": -53,
-          "pointsFor": 333,
-          "pointsAgainst": 386
-        },
-        {
           "team": "CIN",
-          "sourceOrder": 11,
-          "wins": 10,
+          "sourceOrder": 2,
+          "wins": 11,
           "losses": 5,
           "ties": 0,
-          "pct": 0.6666667,
-          "differential": 79,
-          "pointsFor": 418,
-          "pointsAgainst": 339
+          "pct": 0.6875,
+          "differential": 86,
+          "pointsFor": 455,
+          "pointsAgainst": 369
+        },
+        {
+          "team": "BAL",
+          "sourceOrder": 7,
+          "wins": 5,
+          "losses": 10,
+          "ties": 1,
+          "pct": 0.34375,
+          "differential": -60,
+          "pointsFor": 363,
+          "pointsAgainst": 423
         },
         {
           "team": "PIT",
@@ -5008,7 +5008,7 @@
         },
         {
           "team": "HOU",
-          "sourceOrder": 5,
+          "sourceOrder": 6,
           "wins": 6,
           "losses": 9,
           "ties": 0,
@@ -5019,7 +5019,7 @@
         },
         {
           "team": "IND",
-          "sourceOrder": 7,
+          "sourceOrder": 8,
           "wins": 4,
           "losses": 11,
           "ties": 0,
@@ -5030,7 +5030,7 @@
         },
         {
           "team": "TEN",
-          "sourceOrder": 9,
+          "sourceOrder": 10,
           "wins": 3,
           "losses": 12,
           "ties": 0,
@@ -5047,7 +5047,7 @@
       "teams": [
         {
           "team": "DEN",
-          "sourceOrder": 2,
+          "sourceOrder": 3,
           "wins": 11,
           "losses": 4,
           "ties": 0,
@@ -5058,7 +5058,7 @@
         },
         {
           "team": "LV",
-          "sourceOrder": 4,
+          "sourceOrder": 5,
           "wins": 6,
           "losses": 9,
           "ties": 0,
@@ -5069,7 +5069,7 @@
         },
         {
           "team": "LAC",
-          "sourceOrder": 8,
+          "sourceOrder": 9,
           "wins": 3,
           "losses": 12,
           "ties": 0,
