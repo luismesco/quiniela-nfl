@@ -2,7 +2,7 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2027-01-01T04:27:09.431Z",
+  "fetchedAt": "2027-01-01T04:32:22.805Z",
   "calendarUpdatedAt": "2027-01-01T04:27:09.431Z",
   "standingsUpdatedAt": "2027-01-01T04:27:09.431Z",
   "standingsSource": "ESPN",
@@ -3621,7 +3621,7 @@
       "neutral": false,
       "status": "live",
       "awayScore": 30,
-      "homeScore": 30
+      "homeScore": 36
     },
     {
       "id": "2026_17_WAS_JAX",
