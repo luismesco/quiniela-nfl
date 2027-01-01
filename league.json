@@ -2,9 +2,9 @@
   "schema": 1,
   "author": "Luis Montañez Escobar",
   "season": 2026,
-  "fetchedAt": "2027-01-01T03:40:21.910Z",
-  "calendarUpdatedAt": "2027-01-01T03:37:11.606Z",
-  "standingsUpdatedAt": "2027-01-01T03:37:11.606Z",
+  "fetchedAt": "2027-01-01T03:40:36.499Z",
+  "calendarUpdatedAt": "2027-01-01T03:40:36.499Z",
+  "standingsUpdatedAt": "2027-01-01T03:40:36.499Z",
   "standingsSource": "ESPN",
   "calendarSource": "nflverse / ESPN",
   "games": [
